@@ -142,4 +142,9 @@ def main():
 
 
 if __name__ == "__main__":
+    if "--test" in sys.argv:
+        r = requests.post(f"https://api.telegram.org/bot{os.environ['TELEGRAM_TOKEN']}/sendMessage",
+                          data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": "✅ Bot de camisetas conectado. Te voy a avisar cuando salgan ofertas talle L."}, timeout=30)
+        print(r.status_code, r.text)
+        sys.exit(0 if r.ok else 1)
     main()
