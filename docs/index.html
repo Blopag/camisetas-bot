@@ -20,7 +20,7 @@ header{padding:16px 20px;border-bottom:1px solid #262a33}h1{margin:0;font-size:2
 <div class="bar">
 <input id="q" placeholder="Buscar equipo...">
 <select id="store"><option value="">Todas las tiendas</option></select>
-<select id="sort"><option value="disc">Mayor descuento</option><option value="price">Menor precio</option><option value="new">Más nuevas</option></select>
+<select id="sort"><option value="price" selected>Precio: menor a mayor</option><option value="priceDesc">Precio: mayor a menor</option><option value="disc">Mayor descuento</option><option value="new">Más nuevas</option></select>
 <label><input type="checkbox" id="cuotas"> Solo en cuotas sin interés</label>
 <span id="cnt" class="st"></span></div>
 <div class="grid" id="g"></div>
@@ -31,7 +31,7 @@ $('upd').textContent='Actualizado: '+new Date(d.updated).toLocaleString('es-AR')
 [...new Set(D.map(i=>i.store))].sort().forEach(s=>$('store').add(new Option(s,s)));render()});
 function render(){const q=$('q').value.toLowerCase(),s=$('store').value,c=$('cuotas').checked;
 let L=D.filter(i=>(!q||i.name.toLowerCase().includes(q))&&(!s||i.store===s)&&(!c||i.installments>1));
-const so=$('sort').value;L.sort(so==='price'?(a,b)=>a.price-b.price:so==='new'?(a,b)=>b.first_seen.localeCompare(a.first_seen):(a,b)=>b.discount-a.discount);
+const so=$('sort').value;L.sort(so==='price'?(a,b)=>a.price-b.price:so==='priceDesc'?(a,b)=>b.price-a.price:so==='new'?(a,b)=>b.first_seen.localeCompare(a.first_seen):(a,b)=>b.discount-a.discount);
 $('cnt').textContent=L.length+' productos';
 $('g').innerHTML=L.map(i=>`<a class="card" href="${i.url}" target="_blank" rel="noopener"><span class="off">-${i.discount}%</span>${Date.now()-new Date(i.first_seen)<864e5*1.5?'<span class="new">NUEVO</span>':''}<img loading="lazy" src="${i.image}"><div class="b"><span class="st">${i.store}</span><span class="nm">${i.name}</span><span class="pr">${m(i.price)}</span><span class="old">${m(i.list_price)}</span><span class="cu">${i.installments>1?i.installments+' cuotas sin interés de '+m(i.installment_value):'<span class=st>Sin cuotas sin interés</span>'}</span></div></a>`).join('')}
 ['q','store','sort','cuotas'].forEach(i=>$(i).addEventListener('input',render));

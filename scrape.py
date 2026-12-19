@@ -95,6 +95,7 @@ def notify(items):
     if not token or not chat or not items:
         print(f"Telegram: {'sin credenciales' if not token else 'nada nuevo'} ({len(items)} items)")
         return
+    items = sorted(items, key=lambda i: i["price"])  # mas baratas primero
     for it in items[:20]:
         c = f"{it['installments']} cuotas sin interés de ${it['installment_value']:,.0f}" if it["installments"] > 1 else "sin cuotas"
         txt = (f"🔥 {it['name']}\n{it['store']} · Talle {CFG['size']}\n${it['price']:,.0f} (-{it['discount']}%, antes ${it['list_price']:,.0f})\n💳 {c}\n{it['url']}").replace(",", ".")
