@@ -1,0 +1,25 @@
+{
+  "size": "L",
+  "size_aliases": ["la", "large"],
+  "min_discount_pct": 20,
+  "min_installments": 1,
+  "search_terms": ["camiseta", "camiseta futbol", "camiseta seleccion", "camiseta titular", "camiseta alternativa", "camiseta entrenamiento"],
+  "max_pages_per_term": 8,
+  "sites": [
+    {"name": "Sporting", "base": "https://www.sporting.com.ar"},
+    {"name": "Sportotal", "base": "https://www.sportotal.com.ar"},
+    {"name": "Sportline", "base": "https://www.sportline.com.ar"},
+    {"name": "Grid", "base": "https://www.grid.com.ar"},
+    {"name": "Dash Deportes", "base": "https://www.dashdeportes.com.ar"},
+    {"name": "Red Sport", "base": "https://www.redsportonline.com.ar"},
+    {"name": "Mega Sports", "base": "https://www.megasports.com.ar"},
+    {"name": "Rossetti", "base": "https://www.rossettideportes.com"},
+    {"name": "Dexter", "base": "https://www.dexter.com.ar", "type": "sfcc"},
+    {"name": "Stock Center", "base": "https://www.stockcenter.com.ar", "type": "sfcc"},
+    {"name": "Moov", "base": "https://www.moov.com.ar", "type": "sfcc"},
+    {"name": "Vaypol", "base": "https://www.vaypol.com.ar", "type": "vaypol"},
+    {"name": "Solo Deportes", "base": "https://www.solodeportes.com.ar", "type": "solodeportes"}
+  ],
+  "exclude_words": ["mujer", "women", "woman", "nino", "nina", "kids", "infantil", "infant", "junior", "bebe", "baby", "authentic", "jugador", "player", "match", "running", "musculosa", "basquet", "basket", "rugby", "padel", "tenis", "yoga", "gym", "fitness", "remera", "polera", "termica", "ciclismo", "voley", "hockey", "arquero", "goalkeeper"],
+  "football_words": ["futbol", "boca", "river", "racing", "independiente", "san lorenzo", "estudiantes", "velez", "newell", "rosario central", "talleres", "belgrano", "lanus", "banfield", "huracan", "argentinos", "gimnasia", "defensa", "tigre", "platense", "union", "colon", "godoy cruz", "instituto", "central cordoba", "sarmiento", "barracas", "riestra", "atletico tucuman", "afa", "seleccion", "argentina", "brasil", "españa", "espana", "francia", "alemania", "italia", "inglaterra", "portugal", "mexico", "uruguay", "colombia", "real madrid", "barcelona", "psg", "paris saint", "manchester", "liverpool", "chelsea", "arsenal", "juventus", "milan", "inter", "bayern", "atletico de madrid", "tottenham", "dortmund", "ajax", "flamengo", "palmeiras", "corinthians", "santos", "penarol", "nacional", "titular", "suplente", "alternativa", "entrenamiento", "pre match", "prematch", "training", "club", "home", "away", "fc", "cf"]
+}

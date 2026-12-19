@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Camisetas en oferta · Talle L</title>
+<style>
+:root{--bg:#0f1115;--card:#1a1d24;--tx:#e8eaed;--mut:#8b93a1;--ac:#22c55e;--red:#ef4444}
+*{box-sizing:border-box}body{margin:0;font:15px system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+header{padding:16px 20px;border-bottom:1px solid #262a33}h1{margin:0;font-size:20px}#upd{color:var(--mut);font-size:13px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;padding:12px 20px;align-items:center}
+.bar input,.bar select{background:var(--card);color:var(--tx);border:1px solid #2c313b;border-radius:8px;padding:8px}
+.bar label{color:var(--mut);display:flex;gap:6px;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;padding:0 20px 30px}
+.card{background:var(--card);border-radius:12px;overflow:hidden;text-decoration:none;color:inherit;position:relative;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;background:#fff}.b{padding:10px;display:flex;flex-direction:column;gap:4px}
+.st{color:var(--mut);font-size:12px}.nm{font-size:14px;line-height:1.3}.pr{font-size:20px;font-weight:700}
+.old{color:var(--mut);text-decoration:line-through;font-size:13px}.cu{color:var(--ac);font-size:13px}
+.off{position:absolute;top:8px;left:8px;background:var(--red);color:#fff;border-radius:6px;padding:3px 7px;font-weight:700}
+.new{position:absolute;top:8px;right:8px;background:var(--ac);color:#000;border-radius:6px;padding:3px 7px;font-weight:700;font-size:12px}
+</style></head><body>
+<header><h1>👕 Camisetas de fútbol en oferta · Talle <span id="sz">L</span></h1><div id="upd"></div></header>
+<div class="bar">
+<input id="q" placeholder="Buscar equipo...">
+<select id="store"><option value="">Todas las tiendas</option></select>
+<select id="sort"><option value="disc">Mayor descuento</option><option value="price">Menor precio</option><option value="new">Más nuevas</option></select>
+<label><input type="checkbox" id="cuotas"> Solo en cuotas sin interés</label>
+<span id="cnt" class="st"></span></div>
+<div class="grid" id="g"></div>
+<script>
+let D=[];const $=id=>document.getElementById(id),m=n=>'$'+Math.round(n).toLocaleString('es-AR');
+fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{D=d.items;$('sz').textContent=d.size;
+$('upd').textContent='Actualizado: '+new Date(d.updated).toLocaleString('es-AR')+' · mínimo '+d.min_discount+'% off';
+[...new Set(D.map(i=>i.store))].sort().forEach(s=>$('store').add(new Option(s,s)));render()});
+function render(){const q=$('q').value.toLowerCase(),s=$('store').value,c=$('cuotas').checked;
+let L=D.filter(i=>(!q||i.name.toLowerCase().includes(q))&&(!s||i.store===s)&&(!c||i.installments>1));
+const so=$('sort').value;L.sort(so==='price'?(a,b)=>a.price-b.price:so==='new'?(a,b)=>b.first_seen.localeCompare(a.first_seen):(a,b)=>b.discount-a.discount);
+$('cnt').textContent=L.length+' productos';
+$('g').innerHTML=L.map(i=>`<a class="card" href="${i.url}" target="_blank" rel="noopener"><span class="off">-${i.discount}%</span>${Date.now()-new Date(i.first_seen)<864e5*1.5?'<span class="new">NUEVO</span>':''}<img loading="lazy" src="${i.image}"><div class="b"><span class="st">${i.store}</span><span class="nm">${i.name}</span><span class="pr">${m(i.price)}</span><span class="old">${m(i.list_price)}</span><span class="cu">${i.installments>1?i.installments+' cuotas sin interés de '+m(i.installment_value):'<span class=st>Sin cuotas sin interés</span>'}</span></div></a>`).join('')}
+['q','store','sort','cuotas'].forEach(i=>$(i).addEventListener('input',render));
+</script></body></html>
