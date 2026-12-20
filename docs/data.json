@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:00:59+00:00",
+ "updated": "2026-12-20T05:41:05+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -22,6 +22,25 @@
    ],
    "sku": "66306",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/1997299/https---rossport.jpg?v=638793064662930000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Sportotal:26780",
+   "store": "Sportotal",
+   "name": "Camiseta Hombre Flash Universitario Rc Titular",
+   "brand": "Flash",
+   "url": "https://www.sportotal.com.ar/camiseta-hombre-flash-universitario-rc-titular-in32066tit-19166-blanco-celeste-amarillo/p",
+   "gender": "HOMBRE",
+   "price": 37999.0,
+   "list_price": 75999.0,
+   "discount": 50,
+   "installments": 9,
+   "installment_value": 4222.11,
+   "cards": [
+    "Naranja"
+   ],
+   "sku": "140817",
+   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/679206/IN32066TIT-19166-BLANCO-CELESTE-AMARILLO_1.png?v=639027042070430000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -80,6 +99,25 @@
    "installment_value": 24999,
    "sku": "10-JJ4320",
    "image": "https://production.cdn.vaypol.com/variants/w9pb08uqqw8qpxsvrsx9dts724f1/b96acdf7b3e1356dea9bd5656af8e64bbc8ce1f5cfda2a0d1e2d872323b20cc0",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Sportotal:23222",
+   "store": "Sportotal",
+   "name": "Camiseta Adidas Hombre Local Inter Miami Cf 25-26 Messi",
+   "brand": "Adidas",
+   "url": "https://www.sportotal.com.ar/camiseta-adidas-hombre-local-inter-miami-cf-25-26-messi-ji6817-1074-easy-pink/p",
+   "gender": "HOMBRE",
+   "price": 69999.0,
+   "list_price": 129999.0,
+   "discount": 46,
+   "installments": 9,
+   "installment_value": 7777.66,
+   "cards": [
+    "Naranja"
+   ],
+   "sku": "123004",
+   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/633821/JI6817-1074-EASY-PINK_1.png?v=638774912938970000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -284,6 +322,101 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
+   "id": "Sportotal:26424",
+   "store": "Sportotal",
+   "name": "Camiseta Sportivo Desamparados Retiel Alternativa  2026",
+   "brand": "RETIEL",
+   "url": "https://www.sportotal.com.ar/camiseta-sportivo-desamparados-retiel-alternativa--2026-csdaltern26-12221-naranja/p",
+   "gender": "HOMBRE",
+   "price": 49999.0,
+   "list_price": 74999.0,
+   "discount": 33,
+   "installments": 9,
+   "installment_value": 5555.44,
+   "cards": [
+    "Naranja"
+   ],
+   "sku": "138952",
+   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/673356/CSDALTERN26-12221-NARANJA_1.png?v=638992471298800000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Sportotal:26278",
+   "store": "Sportotal",
+   "name": "Camiseta Fiume Oficial Godoy Cruz 2025",
+   "brand": "FIUME",
+   "url": "https://www.sportotal.com.ar/camiseta-fiume-oficial-godoy-cruz-2025-261gc6055-1078-francia-blanco/p",
+   "gender": "HOMBRE",
+   "price": 79999.0,
+   "list_price": 119900.0,
+   "discount": 33,
+   "installments": 9,
+   "installment_value": 8888.77,
+   "cards": [
+    "Naranja"
+   ],
+   "sku": "138213",
+   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/671379/261GC6055-1078-FRANCIA-BLANCO_1.png?v=638984052897800000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Sportotal:27323",
+   "store": "Sportotal",
+   "name": "Camiseta Adidas Boca Juniors Alternativa Hombre",
+   "brand": "Adidas",
+   "url": "https://www.sportotal.com.ar/camiseta-adidas-boca-juniors-alternativa-hombre-kv2848-1074-pyrite/p",
+   "gender": "HOMBRE",
+   "price": 99999.0,
+   "list_price": 149999.0,
+   "discount": 33,
+   "installments": 9,
+   "installment_value": 11111.0,
+   "cards": [
+    "Naranja"
+   ],
+   "sku": "143390",
+   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/688212/KV2848-1074-PYRITE_1.jpg?v=639072162747300000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Sportotal:27322",
+   "store": "Sportotal",
+   "name": "Camiseta Adidas River Plate Oficial 25/26",
+   "brand": "Adidas",
+   "url": "https://www.sportotal.com.ar/camiseta-adidas-river-plate-oficial-kv7679-1074-white/p",
+   "gender": "HOMBRE",
+   "price": 99999.0,
+   "list_price": 149999.0,
+   "discount": 33,
+   "installments": 9,
+   "installment_value": 11111.0,
+   "cards": [
+    "Naranja"
+   ],
+   "sku": "143385",
+   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/688222/KV7679-1074-WHITE_1.jpg?v=639072163040170000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Sportotal:27348",
+   "store": "Sportotal",
+   "name": "Camiseta Adidas River Plate 3 Alternativa Hombre 26/27",
+   "brand": "Adidas",
+   "url": "https://www.sportotal.com.ar/camiseta-adidas-river-plate-3-alternativa-hombre-26-27-jj4331-1074-unipur-betsca/p",
+   "gender": "HOMBRE",
+   "price": 99999.0,
+   "list_price": 149999.0,
+   "discount": 33,
+   "installments": 9,
+   "installment_value": 11111.0,
+   "cards": [
+    "Naranja"
+   ],
+   "sku": "143494",
+   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/687599/JJ4331-1074-UNIPUR-BETSCA_1.jpg?v=639072155088900000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
    "id": "Sporting:71197",
    "store": "Sporting",
    "name": "Camiseta Puma Valencia CF Local Réplica De Hombre",
@@ -435,6 +568,27 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
+   "id": "Dash Deportes:53111",
+   "store": "Dash Deportes",
+   "name": "CAMISETA OFICIAL PUMA CLUB ATLETICO INDEPENDIENTE HOMBRE",
+   "brand": "Puma",
+   "url": "https://www.dashdeportes.com.ar/camiseta-oficial-puma-club-atletico-independiente-futbol-hombre-9626015/p",
+   "gender": "Hombre",
+   "price": 104999.0,
+   "list_price": 149999.0,
+   "discount": 30,
+   "installments": 3,
+   "installment_value": 34999.66,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
+   "sku": "436682",
+   "image": "https://essential.vteximg.com.br/arquivos/ids/3201644/962-6015_1.jpg.jpg?v=639160178018570000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
    "id": "Sportline:2093973",
    "store": "Sportline",
    "name": "Camiseta De Fútbol Puma Independiente Home New Adp 26 Hombre",
@@ -554,6 +708,25 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
+   "id": "Sportotal:22645",
+   "store": "Sportotal",
+   "name": "Camiseta Godoy Cruz Alternativa 1 Fiume Hombre 2025",
+   "brand": "FIUME",
+   "url": "https://www.sportotal.com.ar/camiseta-godoy-cruz-alternativa-1-fiume-hombre-2025-261gc6001-1078-blanco/p",
+   "gender": "HOMBRE",
+   "price": 69999.0,
+   "list_price": 89990.0,
+   "discount": 22,
+   "installments": 9,
+   "installment_value": 7777.66,
+   "cards": [
+    "Naranja"
+   ],
+   "sku": "120069",
+   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/629878/261GC6001-1078-BLANCO_1.png?v=638743833929030000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
    "id": "Sporting:71162",
    "store": "Sporting",
    "name": "Camiseta Puma Manchester City 26/27 Titular De Hombre",
@@ -619,5 +792,5 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   }
  ],
- "all_count": 155
+ "all_count": 226
 }
