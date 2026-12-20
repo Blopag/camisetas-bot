@@ -80,8 +80,9 @@ def evaluate(p, site):
             ins = [i for i in o["Installments"] if i["InterestRate"] == 0]
             cuotas = max([i["NumberOfInstallments"] for i in ins] or [1])
             cuota_val = next((i["Value"] for i in ins if i["NumberOfInstallments"] == cuotas), o["Price"])
+            cards = sorted({i["PaymentSystemName"] for i in ins if i["NumberOfInstallments"] == cuotas and i.get("PaymentSystemName")}) if cuotas > 1 else []
             cand = {"price": o["Price"], "list_price": lst, "discount": disc, "installments": cuotas,
-                    "installment_value": cuota_val, "sku": it["itemId"], "image": (it["images"] or [{}])[0].get("imageUrl", "")}
+                    "installment_value": cuota_val, "cards": cards, "sku": it["itemId"], "image": (it["images"] or [{}])[0].get("imageUrl", "")}
             if best is None or cand["price"] < best["price"]:
                 best = cand
     if not best:
@@ -97,8 +98,11 @@ def notify(items):
         return
     items = sorted(items, key=lambda i: i["price"])  # mas baratas primero
     for it in items[:20]:
-        c = f"{it['installments']} cuotas sin interés de ${it['installment_value']:,.0f}" if it["installments"] > 1 else "sin cuotas"
-        txt = (f"🔥 {it['name']}\n{it['store']} · Talle {CFG['size']}\n${it['price']:,.0f} (-{it['discount']}%, antes ${it['list_price']:,.0f})\n💳 {c}\n{it['url']}").replace(",", ".")
+        fmt = lambda n: f"{n:,.0f}".replace(",", ".")
+        c = f"{it['installments']} cuotas sin interés de ${fmt(it['installment_value'])}" if it["installments"] > 1 else "sin cuotas"
+        if it.get("cards"):
+            c += f" ({', '.join(it['cards'])})"
+        txt = f"🔥 {it['name']}\n{it['store']} · Talle {CFG['size']}\n${fmt(it['price'])} (-{it['discount']}%, antes ${fmt(it['list_price'])})\n💳 {c}\n{it['url']}"
         requests.post(f"https://api.telegram.org/bot{token}/sendMessage", data={"chat_id": chat, "text": txt}, timeout=30)
     if len(items) > 20:
         requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
