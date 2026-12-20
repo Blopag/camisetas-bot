@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:41:05+00:00",
+ "updated": "2026-12-20T15:56:50+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -417,27 +417,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Sporting:71197",
-   "store": "Sporting",
-   "name": "Camiseta Puma Valencia CF Local Réplica De Hombre",
-   "brand": "PUMA",
-   "url": "https://www.sporting.com.ar/camiseta-puma-valencia-cf-local-replica-de-hombre-78452301-000/p",
-   "gender": "Hombre",
-   "price": 108799.2,
-   "list_price": 159999.0,
-   "discount": 32,
-   "installments": 12,
-   "installment_value": 9066.6,
-   "cards": [
-    "Mastercard",
-    "Mastercard - Cencopay",
-    "Naranja"
-   ],
-   "sku": "310345389",
-   "image": "https://sporting.vteximg.com.br/arquivos/ids/3291326/78452301-000-1.jpg?v=639262832133700000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Rossetti:19323",
    "store": "Rossetti",
    "name": "CAMISETA FUTBOL HOMBRE ADIDAS ITALIA RETRO 70s",
@@ -632,27 +611,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Sporting:71510",
-   "store": "Sporting",
-   "name": "Camiseta Puma Independiente King Retro De Hombre",
-   "brand": "PUMA",
-   "url": "https://www.sporting.com.ar/camiseta-puma-independiente-king-retro-de-hombre-78694602-000/p",
-   "gender": "Hombre",
-   "price": 143999.2,
-   "list_price": 199999.0,
-   "discount": 28,
-   "installments": 12,
-   "installment_value": 11999.93,
-   "cards": [
-    "Mastercard",
-    "Mastercard - Cencopay",
-    "Naranja"
-   ],
-   "sku": "310348264",
-   "image": "https://sporting.vteximg.com.br/arquivos/ids/3319338/78694602-000-1.jpg?v=639268066308370000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Vaypol:26668",
    "store": "Vaypol",
    "name": "Camiseta Puma Visitante AC Milan 25/26",
@@ -727,27 +685,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Sporting:71162",
-   "store": "Sporting",
-   "name": "Camiseta Puma Manchester City 26/27 Titular De Hombre",
-   "brand": "PUMA",
-   "url": "https://www.sporting.com.ar/camiseta-puma-manchester-city-26-27-titular-de-hombre-78432601-000/p",
-   "gender": "Hombre",
-   "price": 119999.2,
-   "list_price": 149999.0,
-   "discount": 20,
-   "installments": 12,
-   "installment_value": 9999.93,
-   "cards": [
-    "Mastercard",
-    "Mastercard - Cencopay",
-    "Naranja"
-   ],
-   "sku": "310344969",
-   "image": "https://sporting.vteximg.com.br/arquivos/ids/3286007/78432601-000-1.jpg?v=639259612911100000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Red Sport:371783",
    "store": "Red Sport",
    "name": "CAMISETA NIKE PAÍSES BAJOS 2026 STADIUM",
@@ -767,28 +704,6 @@
    ],
    "sku": "1784746",
    "image": "https://redsport.vteximg.com.br/arquivos/ids/1226052/GA025539110.jpg?v=639175522064370000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Sporting:59108",
-   "store": "Sporting",
-   "name": "Camiseta adidas Selección Argentina 26 Oficial Titular de Hombre",
-   "brand": "ADIDAS",
-   "url": "https://www.sporting.com.ar/camiseta-adidas-seleccion-argentina-26-oficial-titular-de-hombre-6jm5897-000/p",
-   "gender": "Hombre",
-   "price": 191999.2,
-   "list_price": 239999.0,
-   "discount": 20,
-   "installments": 12,
-   "installment_value": 15999.93,
-   "cards": [
-    "Mastercard",
-    "Mastercard - Cencopay",
-    "Naranja",
-    "Visa"
-   ],
-   "sku": "310240654",
-   "image": "https://sporting.vteximg.com.br/arquivos/ids/2263285/6JM5897-000-1.jpg?v=638986545927900000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   }
  ],
