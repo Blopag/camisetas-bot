@@ -18,7 +18,12 @@
     {"name": "Stock Center", "base": "https://www.stockcenter.com.ar", "type": "sfcc"},
     {"name": "Moov", "base": "https://www.moov.com.ar", "type": "sfcc"},
     {"name": "Vaypol", "base": "https://www.vaypol.com.ar", "type": "vaypol"},
-    {"name": "Solo Deportes", "base": "https://www.solodeportes.com.ar", "type": "solodeportes"}
+    {"name": "Solo Deportes", "base": "https://www.solodeportes.com.ar", "type": "solodeportes"},
+    {"name": "Tienda River", "base": "https://www.tiendariver.com"},
+    {"name": "Boca Shop", "base": "https://www.bocashop.com.ar"},
+    {"name": "AFA Shop", "base": "https://www.afashop.com.ar"},
+    {"name": "Umbro Oficial", "base": "https://tienda.umbro.com.ar"},
+    {"name": "Atomik Oficial", "base": "https://www.atomik.com.ar"}
   ],
   "exclude_words": ["mujer", "women", "woman", "nino", "nina", "kids", "infantil", "infant", "junior", "bebe", "baby", "authentic", "jugador", "player", "match", "running", "musculosa", "basquet", "basket", "rugby", "padel", "tenis", "yoga", "gym", "fitness", "remera", "polera", "termica", "ciclismo", "voley", "hockey", "arquero", "goalkeeper"],
   "football_words": ["futbol", "boca", "river", "racing", "independiente", "san lorenzo", "estudiantes", "velez", "newell", "rosario central", "talleres", "belgrano", "lanus", "banfield", "huracan", "argentinos", "gimnasia", "defensa", "tigre", "platense", "union", "colon", "godoy cruz", "instituto", "central cordoba", "sarmiento", "barracas", "riestra", "atletico tucuman", "afa", "seleccion", "argentina", "brasil", "españa", "espana", "francia", "alemania", "italia", "inglaterra", "portugal", "mexico", "uruguay", "colombia", "real madrid", "barcelona", "psg", "paris saint", "manchester", "liverpool", "chelsea", "arsenal", "juventus", "milan", "inter", "bayern", "atletico de madrid", "tottenham", "dortmund", "ajax", "flamengo", "palmeiras", "corinthians", "santos", "penarol", "nacional", "titular", "suplente", "alternativa", "entrenamiento", "pre match", "prematch", "training", "club", "home", "away", "fc", "cf"]
