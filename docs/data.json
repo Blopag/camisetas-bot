@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:41:41+00:00",
+ "updated": "2026-12-20T05:00:59+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -15,24 +15,13 @@
    "discount": 50,
    "installments": 12,
    "installment_value": 2434.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
    "sku": "66306",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/1997299/https---rossport.jpg?v=638793064662930000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Sportotal:26780",
-   "store": "Sportotal",
-   "name": "Camiseta Hombre Flash Universitario Rc Titular",
-   "brand": "Flash",
-   "url": "https://www.sportotal.com.ar/camiseta-hombre-flash-universitario-rc-titular-in32066tit-19166-blanco-celeste-amarillo/p",
-   "gender": "HOMBRE",
-   "price": 37999.0,
-   "list_price": 75999.0,
-   "discount": 50,
-   "installments": 9,
-   "installment_value": 4222.11,
-   "sku": "140817",
-   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/679206/IN32066TIT-19166-BLANCO-CELESTE-AMARILLO_1.png?v=639027042070430000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -47,6 +36,11 @@
    "discount": 50,
    "installments": 12,
    "installment_value": 5209.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
    "sku": "83211",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/3837674/https---rossport.jpg?v=638883676648400000",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -63,6 +57,11 @@
    "discount": 50,
    "installments": 12,
    "installment_value": 5209.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
    "sku": "83207",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/3837557/https---rossport.jpg?v=638883671527100000",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -84,22 +83,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Sportotal:23222",
-   "store": "Sportotal",
-   "name": "Camiseta Adidas Hombre Local Inter Miami Cf 25-26 Messi",
-   "brand": "Adidas",
-   "url": "https://www.sportotal.com.ar/camiseta-adidas-hombre-local-inter-miami-cf-25-26-messi-ji6817-1074-easy-pink/p",
-   "gender": "HOMBRE",
-   "price": 69999.0,
-   "list_price": 129999.0,
-   "discount": 46,
-   "installments": 9,
-   "installment_value": 7777.66,
-   "sku": "123004",
-   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/633821/JI6817-1074-EASY-PINK_1.png?v=638774912938970000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Sporting:59177",
    "store": "Sporting",
    "name": "Camiseta adidas España Titular 26 de Hombre",
@@ -111,6 +94,11 @@
    "discount": 41,
    "installments": 12,
    "installment_value": 7433.25,
+   "cards": [
+    "Mastercard",
+    "Mastercard - Cencopay",
+    "Naranja"
+   ],
    "sku": "310241184",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2266869/6JN4390-000-1.jpg?v=638991784691400000",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -127,6 +115,11 @@
    "discount": 40,
    "installments": 12,
    "installment_value": 6000.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
    "sku": "108942",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/16788704/https---rossport.com.ar-images-email-P-77997102.jpg.jpg?v=639270012644400000",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -143,6 +136,11 @@
    "discount": 40,
    "installments": 12,
    "installment_value": 6001.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
    "sku": "85176",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/4791656/https---rossport.jpg?v=638899951124470000",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -159,6 +157,11 @@
    "discount": 40,
    "installments": 12,
    "installment_value": 7499.91,
+   "cards": [
+    "Mastercard",
+    "Mastercard - Cencopay",
+    "Naranja"
+   ],
    "sku": "310266237",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531429/71416101-000-1.jpg?v=639052105267130000",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -175,6 +178,11 @@
    "discount": 40,
    "installments": 12,
    "installment_value": 7500.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
    "sku": "109520",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/16792055/https---rossport.com.ar-images-email-N-HJ4604-497.jpg.jpg?v=639281122785870000",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -191,6 +199,11 @@
    "discount": 40,
    "installments": 12,
    "installment_value": 7500.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
    "sku": "83717",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/4098067/https---rossport.jpg?v=638887925252000000",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -207,24 +220,14 @@
    "discount": 40,
    "installments": 3,
    "installment_value": 29999.8,
+   "cards": [
+    "Cabal",
+    "Mastercard",
+    "Visa",
+    "WH Google Pay"
+   ],
    "sku": "1785603",
    "image": "https://redsport.vteximg.com.br/arquivos/ids/1227123/CAMISETA-NIKE-USA-VISITANTE-JERSEY-2026-STADIUM.jpg?v=639195657863100000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Sporting:68921",
-   "store": "Sporting",
-   "name": "Camiseta Puma Platense Train De Hombre",
-   "brand": "PUMA",
-   "url": "https://www.sporting.com.ar/camiseta-puma-platense-train-de-hombre-66133401-000/p",
-   "gender": "Hombre",
-   "price": 57999.0,
-   "list_price": 89999.0,
-   "discount": 36,
-   "installments": 12,
-   "installment_value": 4833.25,
-   "sku": "310324721",
-   "image": "https://sporting.vteximg.com.br/arquivos/ids/3110014/66133401-000-1.jpg?v=639222337814000000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -271,88 +274,34 @@
    "discount": 35,
    "installments": 6,
    "installment_value": 16333.16,
+   "cards": [
+    "American Express",
+    "Mastercard",
+    "Visa"
+   ],
    "sku": "310248439",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2325774/image-41dcb4d7e1134382be0b7afd1c84364e.jpg?v=639322447799100000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Sportotal:26424",
-   "store": "Sportotal",
-   "name": "Camiseta Sportivo Desamparados Retiel Alternativa  2026",
-   "brand": "RETIEL",
-   "url": "https://www.sportotal.com.ar/camiseta-sportivo-desamparados-retiel-alternativa--2026-csdaltern26-12221-naranja/p",
-   "gender": "HOMBRE",
-   "price": 49999.0,
-   "list_price": 74999.0,
-   "discount": 33,
-   "installments": 9,
-   "installment_value": 5555.44,
-   "sku": "138952",
-   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/673356/CSDALTERN26-12221-NARANJA_1.png?v=638992471298800000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Sportotal:26278",
-   "store": "Sportotal",
-   "name": "Camiseta Fiume Oficial Godoy Cruz 2025",
-   "brand": "FIUME",
-   "url": "https://www.sportotal.com.ar/camiseta-fiume-oficial-godoy-cruz-2025-261gc6055-1078-francia-blanco/p",
-   "gender": "HOMBRE",
-   "price": 79999.0,
-   "list_price": 119900.0,
-   "discount": 33,
-   "installments": 9,
-   "installment_value": 8888.77,
-   "sku": "138213",
-   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/671379/261GC6055-1078-FRANCIA-BLANCO_1.png?v=638984052897800000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Sportotal:27323",
-   "store": "Sportotal",
-   "name": "Camiseta Adidas Boca Juniors Alternativa Hombre",
-   "brand": "Adidas",
-   "url": "https://www.sportotal.com.ar/camiseta-adidas-boca-juniors-alternativa-hombre-kv2848-1074-pyrite/p",
-   "gender": "HOMBRE",
-   "price": 99999.0,
-   "list_price": 149999.0,
-   "discount": 33,
-   "installments": 9,
-   "installment_value": 11111.0,
-   "sku": "143390",
-   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/688212/KV2848-1074-PYRITE_1.jpg?v=639072162747300000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Sportotal:27322",
-   "store": "Sportotal",
-   "name": "Camiseta Adidas River Plate Oficial 25/26",
-   "brand": "Adidas",
-   "url": "https://www.sportotal.com.ar/camiseta-adidas-river-plate-oficial-kv7679-1074-white/p",
-   "gender": "HOMBRE",
-   "price": 99999.0,
-   "list_price": 149999.0,
-   "discount": 33,
-   "installments": 9,
-   "installment_value": 11111.0,
-   "sku": "143385",
-   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/688222/KV7679-1074-WHITE_1.jpg?v=639072163040170000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Sportotal:27348",
-   "store": "Sportotal",
-   "name": "Camiseta Adidas River Plate 3 Alternativa Hombre 26/27",
-   "brand": "Adidas",
-   "url": "https://www.sportotal.com.ar/camiseta-adidas-river-plate-3-alternativa-hombre-26-27-jj4331-1074-unipur-betsca/p",
-   "gender": "HOMBRE",
-   "price": 99999.0,
-   "list_price": 149999.0,
-   "discount": 33,
-   "installments": 9,
-   "installment_value": 11111.0,
-   "sku": "143494",
-   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/687599/JJ4331-1074-UNIPUR-BETSCA_1.jpg?v=639072155088900000",
+   "id": "Sporting:71197",
+   "store": "Sporting",
+   "name": "Camiseta Puma Valencia CF Local Réplica De Hombre",
+   "brand": "PUMA",
+   "url": "https://www.sporting.com.ar/camiseta-puma-valencia-cf-local-replica-de-hombre-78452301-000/p",
+   "gender": "Hombre",
+   "price": 108799.2,
+   "list_price": 159999.0,
+   "discount": 32,
+   "installments": 12,
+   "installment_value": 9066.6,
+   "cards": [
+    "Mastercard",
+    "Mastercard - Cencopay",
+    "Naranja"
+   ],
+   "sku": "310345389",
+   "image": "https://sporting.vteximg.com.br/arquivos/ids/3291326/78452301-000-1.jpg?v=639262832133700000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -367,6 +316,11 @@
    "discount": 31,
    "installments": 12,
    "installment_value": 10350.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
    "sku": "99147",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/16249920/https---rossport.com.ar-images-email-A-JN3706.jpg.jpg?v=639124824342070000",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -383,6 +337,11 @@
    "discount": 31,
    "installments": 6,
    "installment_value": 20833.16,
+   "cards": [
+    "American Express",
+    "Mastercard",
+    "Visa"
+   ],
    "sku": "310260070",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2465671/image-5a92c7b151014f63b70ab04889ff503b.jpg?v=639032155653170000",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -399,6 +358,11 @@
    "discount": 30,
    "installments": 12,
    "installment_value": 6417.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
    "sku": "79148",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/2814973/https---rossport.jpg?v=638852544646500000",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -415,6 +379,13 @@
    "discount": 30,
    "installments": 6,
    "installment_value": 17383.33,
+   "cards": [
+    "American Express",
+    "Cabal",
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
    "sku": "2575912",
    "image": "https://sportline.vteximg.com.br/arquivos/ids/2094796/0146320000011W7_1.jpg.jpg?v=639288131718000000",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -431,6 +402,13 @@
    "discount": 30,
    "installments": 6,
    "installment_value": 17383.33,
+   "cards": [
+    "American Express",
+    "Cabal",
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
    "sku": "2575918",
    "image": "https://sportline.vteximg.com.br/arquivos/ids/2094809/014632000003101_1.jpg.jpg?v=639288156049430000",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -447,24 +425,13 @@
    "discount": 30,
    "installments": 6,
    "installment_value": 17499.83,
+   "cards": [
+    "American Express",
+    "Mastercard",
+    "Visa"
+   ],
    "sku": "310276126",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2608742/image-2909b028f35643fa826a7185f5868af7.jpg?v=639102326847200000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Dash Deportes:53111",
-   "store": "Dash Deportes",
-   "name": "CAMISETA OFICIAL PUMA CLUB ATLETICO INDEPENDIENTE HOMBRE",
-   "brand": "Puma",
-   "url": "https://www.dashdeportes.com.ar/camiseta-oficial-puma-club-atletico-independiente-futbol-hombre-9626015/p",
-   "gender": "Hombre",
-   "price": 104999.0,
-   "list_price": 149999.0,
-   "discount": 30,
-   "installments": 3,
-   "installment_value": 34999.66,
-   "sku": "436682",
-   "image": "https://essential.vteximg.com.br/arquivos/ids/3201644/962-6015_1.jpg.jpg?v=639160178018570000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -479,6 +446,13 @@
    "discount": 30,
    "installments": 6,
    "installment_value": 17500.0,
+   "cards": [
+    "American Express",
+    "Cabal",
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
    "sku": "2583578",
    "image": "https://sportline.vteximg.com.br/arquivos/ids/2041202/480632071437901_1.jpg.jpg?v=639233944519600000",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -495,8 +469,33 @@
    "discount": 30,
    "installments": 6,
    "installment_value": 32499.83,
+   "cards": [
+    "Mastercard",
+    "Visa"
+   ],
    "sku": "400734",
    "image": "https://essential.vteximg.com.br/arquivos/ids/2309543/023-0501_1.jpg?v=639026277327270000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Sporting:71510",
+   "store": "Sporting",
+   "name": "Camiseta Puma Independiente King Retro De Hombre",
+   "brand": "PUMA",
+   "url": "https://www.sporting.com.ar/camiseta-puma-independiente-king-retro-de-hombre-78694602-000/p",
+   "gender": "Hombre",
+   "price": 143999.2,
+   "list_price": 199999.0,
+   "discount": 28,
+   "installments": 12,
+   "installment_value": 11999.93,
+   "cards": [
+    "Mastercard",
+    "Mastercard - Cencopay",
+    "Naranja"
+   ],
+   "sku": "310348264",
+   "image": "https://sporting.vteximg.com.br/arquivos/ids/3319338/78694602-000-1.jpg?v=639268066308370000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -543,24 +542,36 @@
    "discount": 23,
    "installments": 6,
    "installment_value": 19166.5,
+   "cards": [
+    "American Express",
+    "Cabal",
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
    "sku": "2585039",
    "image": "https://sportline.vteximg.com.br/arquivos/ids/2041218/480632078318201_1.jpg.jpg?v=639233944910700000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Sportotal:22645",
-   "store": "Sportotal",
-   "name": "Camiseta Godoy Cruz Alternativa 1 Fiume Hombre 2025",
-   "brand": "FIUME",
-   "url": "https://www.sportotal.com.ar/camiseta-godoy-cruz-alternativa-1-fiume-hombre-2025-261gc6001-1078-blanco/p",
-   "gender": "HOMBRE",
-   "price": 69999.0,
-   "list_price": 89990.0,
-   "discount": 22,
-   "installments": 9,
-   "installment_value": 7777.66,
-   "sku": "120069",
-   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/629878/261GC6001-1078-BLANCO_1.png?v=638743833929030000",
+   "id": "Sporting:71162",
+   "store": "Sporting",
+   "name": "Camiseta Puma Manchester City 26/27 Titular De Hombre",
+   "brand": "PUMA",
+   "url": "https://www.sporting.com.ar/camiseta-puma-manchester-city-26-27-titular-de-hombre-78432601-000/p",
+   "gender": "Hombre",
+   "price": 119999.2,
+   "list_price": 149999.0,
+   "discount": 20,
+   "installments": 12,
+   "installment_value": 9999.93,
+   "cards": [
+    "Mastercard",
+    "Mastercard - Cencopay",
+    "Naranja"
+   ],
+   "sku": "310344969",
+   "image": "https://sporting.vteximg.com.br/arquivos/ids/3286007/78432601-000-1.jpg?v=639259612911100000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -575,10 +586,38 @@
    "discount": 20,
    "installments": 3,
    "installment_value": 39999.73,
+   "cards": [
+    "Cabal",
+    "Mastercard",
+    "Visa",
+    "WH Google Pay"
+   ],
    "sku": "1784746",
    "image": "https://redsport.vteximg.com.br/arquivos/ids/1226052/GA025539110.jpg?v=639175522064370000",
    "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Sporting:59108",
+   "store": "Sporting",
+   "name": "Camiseta adidas Selección Argentina 26 Oficial Titular de Hombre",
+   "brand": "ADIDAS",
+   "url": "https://www.sporting.com.ar/camiseta-adidas-seleccion-argentina-26-oficial-titular-de-hombre-6jm5897-000/p",
+   "gender": "Hombre",
+   "price": 191999.2,
+   "list_price": 239999.0,
+   "discount": 20,
+   "installments": 12,
+   "installment_value": 15999.93,
+   "cards": [
+    "Mastercard",
+    "Mastercard - Cencopay",
+    "Naranja",
+    "Visa"
+   ],
+   "sku": "310240654",
+   "image": "https://sporting.vteximg.com.br/arquivos/ids/2263285/6JM5897-000-1.jpg?v=638986545927900000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
   }
  ],
- "all_count": 197
+ "all_count": 155
 }
