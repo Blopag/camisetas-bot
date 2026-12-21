@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:54:48+00:00",
+ "updated": "2026-12-21T20:03:00+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -86,22 +86,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Vaypol:28058",
-   "store": "Vaypol",
-   "name": "Camiseta adidas Titular De La Juventus 25/26",
-   "brand": "adidas",
-   "url": "https://www.vaypol.com.ar/futbolva/camiseta-adidas-titular-de-la-juventus-25-26-28058",
-   "gender": "Hombre",
-   "price": 74999,
-   "list_price": 149998,
-   "discount": 50,
-   "installments": 3,
-   "installment_value": 24999,
-   "sku": "10-JJ4320",
-   "image": "https://production.cdn.vaypol.com/variants/w9pb08uqqw8qpxsvrsx9dts724f1/b96acdf7b3e1356dea9bd5656af8e64bbc8ce1f5cfda2a0d1e2d872323b20cc0",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Sportotal:23222",
    "store": "Sportotal",
    "name": "Camiseta Adidas Hombre Local Inter Miami Cf 25-26 Messi",
@@ -134,8 +118,8 @@
    "installment_value": 7433.25,
    "cards": [
     "Mastercard",
-    "Mastercard - Cencopay",
-    "Naranja"
+    "Naranja",
+    "Tarjeta Milenia"
    ],
    "sku": "310241184",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2266869/6JN4390-000-1.jpg?v=638991784691400000",
@@ -197,11 +181,32 @@
    "installment_value": 7499.91,
    "cards": [
     "Mastercard",
-    "Mastercard - Cencopay",
-    "Naranja"
+    "Naranja",
+    "Tarjeta Milenia"
    ],
    "sku": "310266237",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531429/71416101-000-1.jpg?v=639052105267130000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Rossetti:21450",
+   "store": "Rossetti",
+   "name": "CAMISETA FUTBOL HOMBRE NIKE INTER DE MILAN ALTERNATIVA 25-26",
+   "brand": "Nike",
+   "url": "https://www.rossettideportes.com/camiseta-futbol-hombre-nike-inter-de-milan-alternativa-25-26-n-hj4604-497-718/p",
+   "gender": "Hombre",
+   "price": 89999.0,
+   "list_price": 149999.0,
+   "discount": 40,
+   "installments": 12,
+   "installment_value": 7500.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
+   "sku": "109520",
+   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/16792055/https---rossport.com.ar-images-email-N-HJ4604-497.jpg.jpg?v=639281122785870000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -261,22 +266,6 @@
    "installment_value": 32499,
    "sku": "10-KA4055",
    "image": "https://production.cdn.vaypol.com/variants/lpbaj0xzdl40c71bahtwa7pq0sya/b96acdf7b3e1356dea9bd5656af8e64bbc8ce1f5cfda2a0d1e2d872323b20cc0",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Vaypol:27577",
-   "store": "Vaypol",
-   "name": "Camiseta adidas Alternativa Boca Juniors Fan 25/26",
-   "brand": "adidas",
-   "url": "https://www.vaypol.com.ar/futbolva/camiseta-adidas-alternativa-boca-juniors-fan-25-26-27577",
-   "gender": "Hombre",
-   "price": 97499,
-   "list_price": 149999,
-   "discount": 35,
-   "installments": 3,
-   "installment_value": 32499,
-   "sku": "10-JJ4281",
-   "image": "https://production.cdn.vaypol.com/variants/nkfy9metrkcccddd2duad19ocb0q/b96acdf7b3e1356dea9bd5656af8e64bbc8ce1f5cfda2a0d1e2d872323b20cc0",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -459,29 +448,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Sportline:2092549",
-   "store": "Sportline",
-   "name": "Camiseta De Fútbol Atomik Titular San Lorenzo 26 Hombre",
-   "brand": "Atomik",
-   "url": "https://www.sportline.com.ar/titular-san-lorenzo-26-0146320000011w7/p",
-   "gender": "HOMBRE",
-   "price": 104300.0,
-   "list_price": 149000.0,
-   "discount": 30,
-   "installments": 6,
-   "installment_value": 17383.33,
-   "cards": [
-    "American Express",
-    "Cabal",
-    "Mastercard",
-    "Naranja",
-    "Visa"
-   ],
-   "sku": "2575912",
-   "image": "https://sportline.vteximg.com.br/arquivos/ids/2094796/0146320000011W7_1.jpg.jpg?v=639288131718000000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Sportline:2092550",
    "store": "Sportline",
    "name": "Camiseta De Fútbol Atomik Suplente San Lorenzo 26 Hombre",
@@ -606,6 +572,50 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
+   "id": "Sporting:66678",
+   "store": "Sporting",
+   "name": "Camiseta adidas Alemania Alternativa 2026 De Hombre",
+   "brand": "ADIDAS ORIGINALS",
+   "url": "https://www.sporting.com.ar/camiseta-adidas-alemania-alternativa-2026-de-hombre-6jn2074-000/p",
+   "gender": "Hombre",
+   "price": 114749.15,
+   "list_price": 149999.0,
+   "discount": 24,
+   "installments": 12,
+   "installment_value": 9562.42,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Tarjeta Milenia"
+   ],
+   "sku": "310305675",
+   "image": "https://sporting.vteximg.com.br/arquivos/ids/2923066/6JN2074-000-1.jpg?v=639178337723530000",
+   "first_seen": "2026-12-21T20:03:00+00:00",
+   "is_new": true
+  },
+  {
+   "id": "Sporting:65571",
+   "store": "Sporting",
+   "name": "Camiseta adidas Titular España 1994 De Hombre",
+   "brand": "ADIDAS",
+   "url": "https://www.sporting.com.ar/camiseta-adidas-titular-espana-1994-de-hombre-6jn3707-000/p",
+   "gender": "Hombre",
+   "price": 137699.15,
+   "list_price": 179999.0,
+   "discount": 24,
+   "installments": 12,
+   "installment_value": 11474.92,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Tarjeta Milenia"
+   ],
+   "sku": "310293922",
+   "image": "https://sporting.vteximg.com.br/arquivos/ids/2790733/6JN3707-000-1.jpg?v=639161878392870000",
+   "first_seen": "2026-12-21T20:03:00+00:00",
+   "is_new": true
+  },
+  {
    "id": "Vaypol:33872",
    "store": "Vaypol",
    "name": "Camiseta Mitre Gimnasia Y Esgrima De Mendoza Titular 2026",
@@ -686,5 +696,5 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   }
  ],
- "all_count": 219
+ "all_count": 224
 }
