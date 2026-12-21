@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:56:50+00:00",
+ "updated": "2026-12-21T00:54:48+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -202,27 +202,6 @@
    ],
    "sku": "310266237",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531429/71416101-000-1.jpg?v=639052105267130000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Rossetti:21450",
-   "store": "Rossetti",
-   "name": "CAMISETA FUTBOL HOMBRE NIKE INTER DE MILAN ALTERNATIVA 25-26",
-   "brand": "Nike",
-   "url": "https://www.rossettideportes.com/camiseta-futbol-hombre-nike-inter-de-milan-alternativa-25-26-n-hj4604-497-718/p",
-   "gender": "Hombre",
-   "price": 89999.0,
-   "list_price": 149999.0,
-   "discount": 40,
-   "installments": 12,
-   "installment_value": 7500.0,
-   "cards": [
-    "Mastercard",
-    "Naranja",
-    "Visa"
-   ],
-   "sku": "109520",
-   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/16792055/https---rossport.com.ar-images-email-N-HJ4604-497.jpg.jpg?v=639281122785870000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -707,5 +686,5 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   }
  ],
- "all_count": 226
+ "all_count": 219
 }
