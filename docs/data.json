@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:03:00+00:00",
+ "updated": "2026-12-22T17:50:53+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -44,27 +44,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Rossetti:16187",
-   "store": "Rossetti",
-   "name": "CAMISETA FUTBOL HOMBRE PUMA KIDSUPER X MANCHESTER CITY",
-   "brand": "Puma",
-   "url": "https://www.rossettideportes.com/camiseta-futbol-hombre-puma-kidsuper-x-manchester-city-p-78106807-718/p",
-   "gender": "Hombre",
-   "price": 62500.0,
-   "list_price": 125000.0,
-   "discount": 50,
-   "installments": 12,
-   "installment_value": 5209.0,
-   "cards": [
-    "Mastercard",
-    "Naranja",
-    "Visa"
-   ],
-   "sku": "83211",
-   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/3837674/https---rossport.jpg?v=638883676648400000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Rossetti:16186",
    "store": "Rossetti",
    "name": "CAMISETA FUTBOL HOMBRE PUMA KIDSUPER X MANCHESTER CITY",
@@ -86,43 +65,24 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Sportotal:23222",
-   "store": "Sportotal",
-   "name": "Camiseta Adidas Hombre Local Inter Miami Cf 25-26 Messi",
-   "brand": "Adidas",
-   "url": "https://www.sportotal.com.ar/camiseta-adidas-hombre-local-inter-miami-cf-25-26-messi-ji6817-1074-easy-pink/p",
-   "gender": "HOMBRE",
-   "price": 69999.0,
-   "list_price": 129999.0,
-   "discount": 46,
-   "installments": 9,
-   "installment_value": 7777.66,
-   "cards": [
-    "Naranja"
-   ],
-   "sku": "123004",
-   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/633821/JI6817-1074-EASY-PINK_1.png?v=638774912938970000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Sporting:59177",
-   "store": "Sporting",
-   "name": "Camiseta adidas España Titular 26 de Hombre",
-   "brand": "ADIDAS",
-   "url": "https://www.sporting.com.ar/camiseta-adidas-espana-titular-26-de-hombre-6jn4390-000/p",
+   "id": "Rossetti:16187",
+   "store": "Rossetti",
+   "name": "CAMISETA FUTBOL HOMBRE PUMA KIDSUPER X MANCHESTER CITY",
+   "brand": "Puma",
+   "url": "https://www.rossettideportes.com/camiseta-futbol-hombre-puma-kidsuper-x-manchester-city-p-78106807-718/p",
    "gender": "Hombre",
-   "price": 89199.0,
-   "list_price": 149999.0,
-   "discount": 41,
+   "price": 62500.0,
+   "list_price": 125000.0,
+   "discount": 50,
    "installments": 12,
-   "installment_value": 7433.25,
+   "installment_value": 5209.0,
    "cards": [
     "Mastercard",
     "Naranja",
-    "Tarjeta Milenia"
+    "Visa"
    ],
-   "sku": "310241184",
-   "image": "https://sporting.vteximg.com.br/arquivos/ids/2266869/6JN4390-000-1.jpg?v=638991784691400000",
+   "sku": "83211",
+   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/3837674/https---rossport.jpg?v=638883676648400000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -189,27 +149,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Rossetti:21450",
-   "store": "Rossetti",
-   "name": "CAMISETA FUTBOL HOMBRE NIKE INTER DE MILAN ALTERNATIVA 25-26",
-   "brand": "Nike",
-   "url": "https://www.rossettideportes.com/camiseta-futbol-hombre-nike-inter-de-milan-alternativa-25-26-n-hj4604-497-718/p",
-   "gender": "Hombre",
-   "price": 89999.0,
-   "list_price": 149999.0,
-   "discount": 40,
-   "installments": 12,
-   "installment_value": 7500.0,
-   "cards": [
-    "Mastercard",
-    "Naranja",
-    "Visa"
-   ],
-   "sku": "109520",
-   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/16792055/https---rossport.com.ar-images-email-N-HJ4604-497.jpg.jpg?v=639281122785870000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Rossetti:16294",
    "store": "Rossetti",
    "name": "CAMISETA FUTBOL HOMBRE NIKE TOTTENHAM HOTSPUR 25−26",
@@ -228,28 +167,6 @@
    ],
    "sku": "83717",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/4098067/https---rossport.jpg?v=638887925252000000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Red Sport:371896",
-   "store": "Red Sport",
-   "name": "CAMISETA NIKE USA VISITANTE JERSEY 2026 STADIUM",
-   "brand": "Nike",
-   "url": "https://www.redsportonline.com.ar/camiseta-nike-usa-visitante-jersey-2026-stadium-ib5395-475/p",
-   "gender": "",
-   "price": 89999.4,
-   "list_price": 149999.0,
-   "discount": 40,
-   "installments": 3,
-   "installment_value": 29999.8,
-   "cards": [
-    "Cabal",
-    "Mastercard",
-    "Visa",
-    "WH Google Pay"
-   ],
-   "sku": "1785603",
-   "image": "https://redsport.vteximg.com.br/arquivos/ids/1227123/CAMISETA-NIKE-USA-VISITANTE-JERSEY-2026-STADIUM.jpg?v=639195657863100000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -448,6 +365,29 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
+   "id": "Sportline:2092549",
+   "store": "Sportline",
+   "name": "Camiseta De Fútbol Atomik Titular San Lorenzo 26 Hombre",
+   "brand": "Atomik",
+   "url": "https://www.sportline.com.ar/titular-san-lorenzo-26-0146320000011w7/p",
+   "gender": "HOMBRE",
+   "price": 104300.0,
+   "list_price": 149000.0,
+   "discount": 30,
+   "installments": 6,
+   "installment_value": 17383.33,
+   "cards": [
+    "American Express",
+    "Cabal",
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
+   "sku": "2575912",
+   "image": "https://sportline.vteximg.com.br/arquivos/ids/2094796/0146320000011W7_1.jpg.jpg?v=639288131718000000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
    "id": "Sportline:2092550",
    "store": "Sportline",
    "name": "Camiseta De Fútbol Atomik Suplente San Lorenzo 26 Hombre",
@@ -590,8 +530,7 @@
    ],
    "sku": "310305675",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2923066/6JN2074-000-1.jpg?v=639178337723530000",
-   "first_seen": "2026-12-21T20:03:00+00:00",
-   "is_new": true
+   "first_seen": "2026-12-21T20:03:00+00:00"
   },
   {
    "id": "Sporting:65571",
@@ -612,8 +551,7 @@
    ],
    "sku": "310293922",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2790733/6JN3707-000-1.jpg?v=639161878392870000",
-   "first_seen": "2026-12-21T20:03:00+00:00",
-   "is_new": true
+   "first_seen": "2026-12-21T20:03:00+00:00"
   },
   {
    "id": "Vaypol:33872",
@@ -696,5 +634,5 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   }
  ],
- "all_count": 224
+ "all_count": 219
 }
