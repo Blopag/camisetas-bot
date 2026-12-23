@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:50:53+00:00",
+ "updated": "2026-12-23T17:43:20+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -37,6 +37,7 @@
    "installments": 9,
    "installment_value": 4222.11,
    "cards": [
+    "Fast payments with Mercado Pago",
     "Naranja"
    ],
    "sku": "140817",
@@ -84,6 +85,50 @@
    "sku": "83211",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/3837674/https---rossport.jpg?v=638883676648400000",
    "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Sportotal:23222",
+   "store": "Sportotal",
+   "name": "Camiseta Adidas Hombre Local Inter Miami Cf 25-26 Messi",
+   "brand": "Adidas",
+   "url": "https://www.sportotal.com.ar/camiseta-adidas-hombre-local-inter-miami-cf-25-26-messi-ji6817-1074-easy-pink/p",
+   "gender": "HOMBRE",
+   "price": 69999.0,
+   "list_price": 129999.0,
+   "discount": 46,
+   "installments": 9,
+   "installment_value": 7777.66,
+   "cards": [
+    "Fast payments with Mercado Pago",
+    "Naranja"
+   ],
+   "sku": "123004",
+   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/633821/JI6817-1074-EASY-PINK_1.png?v=638774912938970000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Sporting:66678",
+   "store": "Sporting",
+   "name": "Camiseta adidas Alemania Alternativa 2026 De Hombre",
+   "brand": "ADIDAS ORIGINALS",
+   "url": "https://www.sporting.com.ar/camiseta-adidas-alemania-alternativa-2026-de-hombre-6jn2074-000/p",
+   "gender": "Hombre",
+   "price": 89249.15,
+   "list_price": 149999.0,
+   "discount": 41,
+   "installments": 12,
+   "installment_value": 7437.42,
+   "cards": [
+    "American Express",
+    "Mastercard",
+    "Naranja",
+    "Tarjeta Milenia",
+    "Visa"
+   ],
+   "sku": "310305675",
+   "image": "https://sporting.vteximg.com.br/arquivos/ids/2923066/6JN2074-000-1.jpg?v=639178337723530000",
+   "first_seen": "2026-12-21T20:03:00+00:00",
+   "is_new": true
   },
   {
    "id": "Rossetti:21327",
@@ -140,12 +185,35 @@
    "installments": 12,
    "installment_value": 7499.91,
    "cards": [
+    "American Express",
     "Mastercard",
     "Naranja",
-    "Tarjeta Milenia"
+    "Tarjeta Milenia",
+    "Visa"
    ],
    "sku": "310266237",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531429/71416101-000-1.jpg?v=639052105267130000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Rossetti:21450",
+   "store": "Rossetti",
+   "name": "CAMISETA FUTBOL HOMBRE NIKE INTER DE MILAN ALTERNATIVA 25-26",
+   "brand": "Nike",
+   "url": "https://www.rossettideportes.com/camiseta-futbol-hombre-nike-inter-de-milan-alternativa-25-26-n-hj4604-497-718/p",
+   "gender": "Hombre",
+   "price": 89999.0,
+   "list_price": 149999.0,
+   "discount": 40,
+   "installments": 12,
+   "installment_value": 7500.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
+   "sku": "109520",
+   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/16792055/https---rossport.com.ar-images-email-N-HJ4604-497.jpg.jpg?v=639281122785870000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -219,29 +287,11 @@
    "installments": 9,
    "installment_value": 5555.44,
    "cards": [
+    "Fast payments with Mercado Pago",
     "Naranja"
    ],
    "sku": "138952",
    "image": "https://sportotalar.vteximg.com.br/arquivos/ids/673356/CSDALTERN26-12221-NARANJA_1.png?v=638992471298800000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Sportotal:26278",
-   "store": "Sportotal",
-   "name": "Camiseta Fiume Oficial Godoy Cruz 2025",
-   "brand": "FIUME",
-   "url": "https://www.sportotal.com.ar/camiseta-fiume-oficial-godoy-cruz-2025-261gc6055-1078-francia-blanco/p",
-   "gender": "HOMBRE",
-   "price": 79999.0,
-   "list_price": 119900.0,
-   "discount": 33,
-   "installments": 9,
-   "installment_value": 8888.77,
-   "cards": [
-    "Naranja"
-   ],
-   "sku": "138213",
-   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/671379/261GC6055-1078-FRANCIA-BLANCO_1.png?v=638984052897800000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -257,6 +307,7 @@
    "installments": 9,
    "installment_value": 11111.0,
    "cards": [
+    "Fast payments with Mercado Pago",
     "Naranja"
    ],
    "sku": "143390",
@@ -276,6 +327,7 @@
    "installments": 9,
    "installment_value": 11111.0,
    "cards": [
+    "Fast payments with Mercado Pago",
     "Naranja"
    ],
    "sku": "143385",
@@ -295,6 +347,7 @@
    "installments": 9,
    "installment_value": 11111.0,
    "cards": [
+    "Fast payments with Mercado Pago",
     "Naranja"
    ],
    "sku": "143494",
@@ -512,27 +565,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Sporting:66678",
-   "store": "Sporting",
-   "name": "Camiseta adidas Alemania Alternativa 2026 De Hombre",
-   "brand": "ADIDAS ORIGINALS",
-   "url": "https://www.sporting.com.ar/camiseta-adidas-alemania-alternativa-2026-de-hombre-6jn2074-000/p",
-   "gender": "Hombre",
-   "price": 114749.15,
-   "list_price": 149999.0,
-   "discount": 24,
-   "installments": 12,
-   "installment_value": 9562.42,
-   "cards": [
-    "Mastercard",
-    "Naranja",
-    "Tarjeta Milenia"
-   ],
-   "sku": "310305675",
-   "image": "https://sporting.vteximg.com.br/arquivos/ids/2923066/6JN2074-000-1.jpg?v=639178337723530000",
-   "first_seen": "2026-12-21T20:03:00+00:00"
-  },
-  {
    "id": "Sporting:65571",
    "store": "Sporting",
    "name": "Camiseta adidas Titular España 1994 De Hombre",
@@ -545,9 +577,11 @@
    "installments": 12,
    "installment_value": 11474.92,
    "cards": [
+    "American Express",
     "Mastercard",
     "Naranja",
-    "Tarjeta Milenia"
+    "Tarjeta Milenia",
+    "Visa"
    ],
    "sku": "310293922",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2790733/6JN3707-000-1.jpg?v=639161878392870000",
@@ -605,6 +639,7 @@
    "installments": 9,
    "installment_value": 7777.66,
    "cards": [
+    "Fast payments with Mercado Pago",
     "Naranja"
    ],
    "sku": "120069",
@@ -634,5 +669,5 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   }
  ],
- "all_count": 219
+ "all_count": 223
 }
