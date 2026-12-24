@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:43:20+00:00",
+ "updated": "2026-12-24T17:32:35+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -87,26 +87,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Sportotal:23222",
-   "store": "Sportotal",
-   "name": "Camiseta Adidas Hombre Local Inter Miami Cf 25-26 Messi",
-   "brand": "Adidas",
-   "url": "https://www.sportotal.com.ar/camiseta-adidas-hombre-local-inter-miami-cf-25-26-messi-ji6817-1074-easy-pink/p",
-   "gender": "HOMBRE",
-   "price": 69999.0,
-   "list_price": 129999.0,
-   "discount": 46,
-   "installments": 9,
-   "installment_value": 7777.66,
-   "cards": [
-    "Fast payments with Mercado Pago",
-    "Naranja"
-   ],
-   "sku": "123004",
-   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/633821/JI6817-1074-EASY-PINK_1.png?v=638774912938970000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Sporting:66678",
    "store": "Sporting",
    "name": "Camiseta adidas Alemania Alternativa 2026 De Hombre",
@@ -119,16 +99,13 @@
    "installments": 12,
    "installment_value": 7437.42,
    "cards": [
-    "American Express",
     "Mastercard",
     "Naranja",
-    "Tarjeta Milenia",
-    "Visa"
+    "Tarjeta Milenia"
    ],
    "sku": "310305675",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2923066/6JN2074-000-1.jpg?v=639178337723530000",
-   "first_seen": "2026-12-21T20:03:00+00:00",
-   "is_new": true
+   "first_seen": "2026-12-21T20:03:00+00:00"
   },
   {
    "id": "Rossetti:21327",
@@ -185,15 +162,35 @@
    "installments": 12,
    "installment_value": 7499.91,
    "cards": [
-    "American Express",
     "Mastercard",
     "Naranja",
-    "Tarjeta Milenia",
-    "Visa"
+    "Tarjeta Milenia"
    ],
    "sku": "310266237",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531429/71416101-000-1.jpg?v=639052105267130000",
    "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Sporting:62068",
+   "store": "Sporting",
+   "name": "Camiseta Puma Platense Alternativa De Hombre",
+   "brand": "PUMA",
+   "url": "https://www.sporting.com.ar/camiseta-puma-platense-alternativa-de-hombre-71417101-000/p",
+   "gender": "Hombre",
+   "price": 89999.0,
+   "list_price": 149999.0,
+   "discount": 40,
+   "installments": 12,
+   "installment_value": 7499.91,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Tarjeta Milenia"
+   ],
+   "sku": "310266229",
+   "image": "https://sporting.vteximg.com.br/arquivos/ids/2531389/71417101-000-1.jpg?v=639052096068130000",
+   "first_seen": "2026-12-24T17:32:35+00:00",
+   "is_new": true
   },
   {
    "id": "Rossetti:21450",
@@ -247,8 +244,8 @@
    "price": 97499,
    "list_price": 149999,
    "discount": 35,
-   "installments": 3,
-   "installment_value": 32499,
+   "installments": 6,
+   "installment_value": 16249,
    "sku": "10-KA4055",
    "image": "https://production.cdn.vaypol.com/variants/lpbaj0xzdl40c71bahtwa7pq0sya/b96acdf7b3e1356dea9bd5656af8e64bbc8ce1f5cfda2a0d1e2d872323b20cc0",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -292,26 +289,6 @@
    ],
    "sku": "138952",
    "image": "https://sportotalar.vteximg.com.br/arquivos/ids/673356/CSDALTERN26-12221-NARANJA_1.png?v=638992471298800000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Sportotal:27323",
-   "store": "Sportotal",
-   "name": "Camiseta Adidas Boca Juniors Alternativa Hombre",
-   "brand": "Adidas",
-   "url": "https://www.sportotal.com.ar/camiseta-adidas-boca-juniors-alternativa-hombre-kv2848-1074-pyrite/p",
-   "gender": "HOMBRE",
-   "price": 99999.0,
-   "list_price": 149999.0,
-   "discount": 33,
-   "installments": 9,
-   "installment_value": 11111.0,
-   "cards": [
-    "Fast payments with Mercado Pago",
-    "Naranja"
-   ],
-   "sku": "143390",
-   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/688212/KV2848-1074-PYRITE_1.jpg?v=639072162747300000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -506,29 +483,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Sportline:2093973",
-   "store": "Sportline",
-   "name": "Camiseta De Fútbol Puma Independiente Home New Adp 26 Hombre",
-   "brand": "Puma",
-   "url": "https://www.sportline.com.ar/independiente-home-new-adp-26-480632071437901/p",
-   "gender": "HOMBRE",
-   "price": 105000.0,
-   "list_price": 149999.0,
-   "discount": 30,
-   "installments": 6,
-   "installment_value": 17500.0,
-   "cards": [
-    "American Express",
-    "Cabal",
-    "Mastercard",
-    "Naranja",
-    "Visa"
-   ],
-   "sku": "2583578",
-   "image": "https://sportline.vteximg.com.br/arquivos/ids/2041202/480632071437901_1.jpg.jpg?v=639233944519600000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Grid:50282",
    "store": "Grid",
    "name": "CAMISETA MITCHELL & NESS FRED TAYLOR  JACKSONVILLE JAGUARS 1998 HOMBRE",
@@ -558,8 +512,8 @@
    "price": 89999,
    "list_price": 119999,
    "discount": 25,
-   "installments": 3,
-   "installment_value": 29999,
+   "installments": 6,
+   "installment_value": 14999,
    "sku": "11-2/779971/02",
    "image": "https://production.cdn.vaypol.com/variants/hcoo7zbx91hfn4bbcf6vfm2ri0lx/b96acdf7b3e1356dea9bd5656af8e64bbc8ce1f5cfda2a0d1e2d872323b20cc0",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -577,11 +531,9 @@
    "installments": 12,
    "installment_value": 11474.92,
    "cards": [
-    "American Express",
     "Mastercard",
     "Naranja",
-    "Tarjeta Milenia",
-    "Visa"
+    "Tarjeta Milenia"
    ],
    "sku": "310293922",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2790733/6JN3707-000-1.jpg?v=639161878392870000",
@@ -597,8 +549,8 @@
    "price": 69299,
    "list_price": 89999,
    "discount": 23,
-   "installments": 3,
-   "installment_value": 23099,
+   "installments": 6,
+   "installment_value": 11549,
    "sku": "135-GYEA12MA0126",
    "image": "https://production.cdn.vaypol.com/variants/k7jdyfcl9s3nt9yfwjnb7w6j7die/b96acdf7b3e1356dea9bd5656af8e64bbc8ce1f5cfda2a0d1e2d872323b20cc0",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -669,5 +621,5 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   }
  ],
- "all_count": 223
+ "all_count": 217
 }
