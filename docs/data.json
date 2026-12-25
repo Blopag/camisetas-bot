@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:32:35+00:00",
+ "updated": "2026-12-25T17:29:31+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -45,27 +45,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Rossetti:16186",
-   "store": "Rossetti",
-   "name": "CAMISETA FUTBOL HOMBRE PUMA KIDSUPER X MANCHESTER CITY",
-   "brand": "Puma",
-   "url": "https://www.rossettideportes.com/camiseta-futbol-hombre-puma-kidsuper-x-manchester-city--p-78106808-723/p",
-   "gender": "Hombre",
-   "price": 62500.0,
-   "list_price": 125000.0,
-   "discount": 50,
-   "installments": 12,
-   "installment_value": 5209.0,
-   "cards": [
-    "Mastercard",
-    "Naranja",
-    "Visa"
-   ],
-   "sku": "83207",
-   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/3837557/https---rossport.jpg?v=638883671527100000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Rossetti:16187",
    "store": "Rossetti",
    "name": "CAMISETA FUTBOL HOMBRE PUMA KIDSUPER X MANCHESTER CITY",
@@ -87,25 +66,45 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Sporting:66678",
-   "store": "Sporting",
-   "name": "Camiseta adidas Alemania Alternativa 2026 De Hombre",
-   "brand": "ADIDAS ORIGINALS",
-   "url": "https://www.sporting.com.ar/camiseta-adidas-alemania-alternativa-2026-de-hombre-6jn2074-000/p",
+   "id": "Rossetti:16186",
+   "store": "Rossetti",
+   "name": "CAMISETA FUTBOL HOMBRE PUMA KIDSUPER X MANCHESTER CITY",
+   "brand": "Puma",
+   "url": "https://www.rossettideportes.com/camiseta-futbol-hombre-puma-kidsuper-x-manchester-city--p-78106808-723/p",
    "gender": "Hombre",
-   "price": 89249.15,
-   "list_price": 149999.0,
-   "discount": 41,
+   "price": 62500.0,
+   "list_price": 125000.0,
+   "discount": 50,
    "installments": 12,
-   "installment_value": 7437.42,
+   "installment_value": 5209.0,
    "cards": [
     "Mastercard",
     "Naranja",
-    "Tarjeta Milenia"
+    "Visa"
    ],
-   "sku": "310305675",
-   "image": "https://sporting.vteximg.com.br/arquivos/ids/2923066/6JN2074-000-1.jpg?v=639178337723530000",
-   "first_seen": "2026-12-21T20:03:00+00:00"
+   "sku": "83207",
+   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/3837557/https---rossport.jpg?v=638883671527100000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Sportotal:23222",
+   "store": "Sportotal",
+   "name": "Camiseta Adidas Hombre Local Inter Miami Cf 25-26 Messi",
+   "brand": "Adidas",
+   "url": "https://www.sportotal.com.ar/camiseta-adidas-hombre-local-inter-miami-cf-25-26-messi-ji6817-1074-easy-pink/p",
+   "gender": "HOMBRE",
+   "price": 69999.0,
+   "list_price": 129999.0,
+   "discount": 46,
+   "installments": 9,
+   "installment_value": 7777.66,
+   "cards": [
+    "Fast payments with Mercado Pago",
+    "Naranja"
+   ],
+   "sku": "123004",
+   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/633821/JI6817-1074-EASY-PINK_1.png?v=638774912938970000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
    "id": "Rossetti:21327",
@@ -163,8 +162,8 @@
    "installment_value": 7499.91,
    "cards": [
     "Mastercard",
-    "Naranja",
-    "Tarjeta Milenia"
+    "Mastercard - Cencopay",
+    "Naranja"
    ],
    "sku": "310266237",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531429/71416101-000-1.jpg?v=639052105267130000",
@@ -184,13 +183,12 @@
    "installment_value": 7499.91,
    "cards": [
     "Mastercard",
-    "Naranja",
-    "Tarjeta Milenia"
+    "Mastercard - Cencopay",
+    "Naranja"
    ],
    "sku": "310266229",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531389/71417101-000-1.jpg?v=639052096068130000",
-   "first_seen": "2026-12-24T17:32:35+00:00",
-   "is_new": true
+   "first_seen": "2026-12-24T17:32:35+00:00"
   },
   {
    "id": "Rossetti:21450",
@@ -244,8 +242,8 @@
    "price": 97499,
    "list_price": 149999,
    "discount": 35,
-   "installments": 6,
-   "installment_value": 16249,
+   "installments": 3,
+   "installment_value": 32499,
    "sku": "10-KA4055",
    "image": "https://production.cdn.vaypol.com/variants/lpbaj0xzdl40c71bahtwa7pq0sya/b96acdf7b3e1356dea9bd5656af8e64bbc8ce1f5cfda2a0d1e2d872323b20cc0",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -512,8 +510,8 @@
    "price": 89999,
    "list_price": 119999,
    "discount": 25,
-   "installments": 6,
-   "installment_value": 14999,
+   "installments": 3,
+   "installment_value": 29999,
    "sku": "11-2/779971/02",
    "image": "https://production.cdn.vaypol.com/variants/hcoo7zbx91hfn4bbcf6vfm2ri0lx/b96acdf7b3e1356dea9bd5656af8e64bbc8ce1f5cfda2a0d1e2d872323b20cc0",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -532,8 +530,8 @@
    "installment_value": 11474.92,
    "cards": [
     "Mastercard",
-    "Naranja",
-    "Tarjeta Milenia"
+    "Mastercard - Cencopay",
+    "Naranja"
    ],
    "sku": "310293922",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2790733/6JN3707-000-1.jpg?v=639161878392870000",
@@ -549,8 +547,8 @@
    "price": 69299,
    "list_price": 89999,
    "discount": 23,
-   "installments": 6,
-   "installment_value": 11549,
+   "installments": 3,
+   "installment_value": 23099,
    "sku": "135-GYEA12MA0126",
    "image": "https://production.cdn.vaypol.com/variants/k7jdyfcl9s3nt9yfwjnb7w6j7die/b96acdf7b3e1356dea9bd5656af8e64bbc8ce1f5cfda2a0d1e2d872323b20cc0",
    "first_seen": "2026-12-19T02:54:42+00:00"
