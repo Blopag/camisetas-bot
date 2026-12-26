@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:29:31+00:00",
+ "updated": "2026-12-26T16:46:36+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -161,9 +161,10 @@
    "installments": 12,
    "installment_value": 7499.91,
    "cards": [
+    "American Express",
     "Mastercard",
     "Mastercard - Cencopay",
-    "Naranja"
+    "Visa"
    ],
    "sku": "310266237",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531429/71416101-000-1.jpg?v=639052105267130000",
@@ -182,9 +183,10 @@
    "installments": 12,
    "installment_value": 7499.91,
    "cards": [
+    "American Express",
     "Mastercard",
     "Mastercard - Cencopay",
-    "Naranja"
+    "Visa"
    ],
    "sku": "310266229",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531389/71417101-000-1.jpg?v=639052096068130000",
@@ -529,9 +531,10 @@
    "installments": 12,
    "installment_value": 11474.92,
    "cards": [
+    "American Express",
     "Mastercard",
     "Mastercard - Cencopay",
-    "Naranja"
+    "Visa"
    ],
    "sku": "310293922",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2790733/6JN3707-000-1.jpg?v=639161878392870000",
@@ -619,5 +622,5 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   }
  ],
- "all_count": 217
+ "all_count": 215
 }
