@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:30:44+00:00",
+ "updated": "2026-12-27T17:15:59+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -45,27 +45,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Rossetti:16186",
-   "store": "Rossetti",
-   "name": "CAMISETA FUTBOL HOMBRE PUMA KIDSUPER X MANCHESTER CITY",
-   "brand": "Puma",
-   "url": "https://www.rossettideportes.com/camiseta-futbol-hombre-puma-kidsuper-x-manchester-city--p-78106808-723/p",
-   "gender": "Hombre",
-   "price": 62500.0,
-   "list_price": 125000.0,
-   "discount": 50,
-   "installments": 12,
-   "installment_value": 5209.0,
-   "cards": [
-    "Mastercard",
-    "Naranja",
-    "Visa"
-   ],
-   "sku": "83207",
-   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/3837557/https---rossport.jpg?v=638883671527100000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Rossetti:16187",
    "store": "Rossetti",
    "name": "CAMISETA FUTBOL HOMBRE PUMA KIDSUPER X MANCHESTER CITY",
@@ -84,6 +63,27 @@
    ],
    "sku": "83211",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/3837674/https---rossport.jpg?v=638883676648400000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Rossetti:16186",
+   "store": "Rossetti",
+   "name": "CAMISETA FUTBOL HOMBRE PUMA KIDSUPER X MANCHESTER CITY",
+   "brand": "Puma",
+   "url": "https://www.rossettideportes.com/camiseta-futbol-hombre-puma-kidsuper-x-manchester-city--p-78106808-723/p",
+   "gender": "Hombre",
+   "price": 62500.0,
+   "list_price": 125000.0,
+   "discount": 50,
+   "installments": 12,
+   "installment_value": 5209.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
+   "sku": "83207",
+   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/3837557/https---rossport.jpg?v=638883671527100000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -161,10 +161,8 @@
    "installments": 12,
    "installment_value": 7499.91,
    "cards": [
-    "American Express",
     "Mastercard",
-    "Mastercard - Cencopay",
-    "Visa"
+    "Mastercard - Cencopay"
    ],
    "sku": "310266237",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531429/71416101-000-1.jpg?v=639052105267130000",
@@ -183,10 +181,8 @@
    "installments": 12,
    "installment_value": 7499.91,
    "cards": [
-    "American Express",
     "Mastercard",
-    "Mastercard - Cencopay",
-    "Visa"
+    "Mastercard - Cencopay"
    ],
    "sku": "310266229",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531389/71417101-000-1.jpg?v=639052096068130000",
@@ -504,6 +500,26 @@
    "first_seen": "2026-12-27T00:20:25+00:00"
   },
   {
+   "id": "Grid:50282",
+   "store": "Grid",
+   "name": "CAMISETA MITCHELL & NESS FRED TAYLOR  JACKSONVILLE JAGUARS 1998 HOMBRE",
+   "brand": "MITCHELL & NESS",
+   "url": "https://www.grid.com.ar/camiseta-mitchell---ness-fred-taylor--jacksonville-jaguars-1998-otros-hombre-0230501/p",
+   "gender": "Hombre",
+   "price": 194999.0,
+   "list_price": 279999.0,
+   "discount": 30,
+   "installments": 6,
+   "installment_value": 32499.83,
+   "cards": [
+    "Mastercard",
+    "Visa"
+   ],
+   "sku": "400734",
+   "image": "https://essential.vteximg.com.br/arquivos/ids/2309543/023-0501_1.jpg?v=639026277327270000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
    "id": "Vaypol:26668",
    "store": "Vaypol",
    "name": "Camiseta Puma Visitante AC Milan 25/26",
@@ -532,10 +548,8 @@
    "installments": 12,
    "installment_value": 11474.92,
    "cards": [
-    "American Express",
     "Mastercard",
-    "Mastercard - Cencopay",
-    "Visa"
+    "Mastercard - Cencopay"
    ],
    "sku": "310293922",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2790733/6JN3707-000-1.jpg?v=639161878392870000",
@@ -623,5 +637,5 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   }
  ],
- "all_count": 222
+ "all_count": 225
 }
