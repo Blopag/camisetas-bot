@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:46:36+00:00",
+ "updated": "2026-12-27T00:20:25+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -235,6 +235,23 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
+   "id": "Vaypol:24521",
+   "store": "Vaypol",
+   "name": "Remera Topper T-Shirt MC Training Up",
+   "brand": "Topper",
+   "url": "https://www.vaypol.com.ar/futbolva/remera-topper-t-shirt-mc-training-up-24521",
+   "gender": "Hombre",
+   "price": 24999,
+   "list_price": 39681,
+   "discount": 37,
+   "installments": 3,
+   "installment_value": 8333,
+   "sku": "66-167027",
+   "image": "https://production.cdn.vaypol.com/variants/o8trvrt0o9tujtcxptyg5fwis20j/b96acdf7b3e1356dea9bd5656af8e64bbc8ce1f5cfda2a0d1e2d872323b20cc0",
+   "first_seen": "2026-12-27T00:20:25+00:00",
+   "is_new": true
+  },
+  {
    "id": "Vaypol:31693",
    "store": "Vaypol",
    "name": "Camiseta adidas Precalentamiento River Plate 25/26",
@@ -374,6 +391,50 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
+   "id": "Rossetti:17793",
+   "store": "Rossetti",
+   "name": "REMERA TRAINING HOMBRE NIKE MODERN",
+   "brand": "Nike",
+   "url": "https://www.rossettideportes.com/remera-training-hombre-nike-modern-n-hv4139-364-721/p",
+   "gender": "Hombre",
+   "price": 55999.0,
+   "list_price": 79999.0,
+   "discount": 30,
+   "installments": 12,
+   "installment_value": 4667.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
+   "sku": "91056",
+   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/8882851/https---rossport.jpg?v=638990829100230000",
+   "first_seen": "2026-12-27T00:20:25+00:00",
+   "is_new": true
+  },
+  {
+   "id": "Rossetti:17794",
+   "store": "Rossetti",
+   "name": "REMERA TRAINING HOMBRE NIKE MODERN",
+   "brand": "Nike",
+   "url": "https://www.rossettideportes.com/remera-training-hombre-nike-modern-n-hv4139-010-716/p",
+   "gender": "Hombre",
+   "price": 55999.0,
+   "list_price": 79999.0,
+   "discount": 30,
+   "installments": 12,
+   "installment_value": 4667.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
+   "sku": "91061",
+   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/8882863/https---rossport.jpg?v=638990829358400000",
+   "first_seen": "2026-12-27T00:20:25+00:00",
+   "is_new": true
+  },
+  {
    "id": "Rossetti:15314",
    "store": "Rossetti",
    "name": "CAMISETA FUTBOL HOMBRE ADIDAS RIVER PLATE PRE PARTIDO 25−26",
@@ -483,24 +544,26 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Grid:50282",
-   "store": "Grid",
-   "name": "CAMISETA MITCHELL & NESS FRED TAYLOR  JACKSONVILLE JAGUARS 1998 HOMBRE",
-   "brand": "MITCHELL & NESS",
-   "url": "https://www.grid.com.ar/camiseta-mitchell---ness-fred-taylor--jacksonville-jaguars-1998-otros-hombre-0230501/p",
+   "id": "Rossetti:19314",
+   "store": "Rossetti",
+   "name": "CAMISETA FUTBOL HOMBRE ADIDAS ALTERNATIVA ALEMANIA 26",
+   "brand": "Adidas",
+   "url": "https://www.rossettideportes.com/camiseta-futbol-hombre-adidas-alternativa-alemania-26-a-jn2074-714/p",
    "gender": "Hombre",
-   "price": 194999.0,
-   "list_price": 279999.0,
+   "price": 104999.0,
+   "list_price": 149999.0,
    "discount": 30,
-   "installments": 6,
-   "installment_value": 32499.83,
+   "installments": 12,
+   "installment_value": 8750.0,
    "cards": [
     "Mastercard",
+    "Naranja",
     "Visa"
    ],
-   "sku": "400734",
-   "image": "https://essential.vteximg.com.br/arquivos/ids/2309543/023-0501_1.jpg?v=639026277327270000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
+   "sku": "99107",
+   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/16248889/https---rossport.com.ar-images-email-A-JN2074.jpg.jpg?v=639124809322000000",
+   "first_seen": "2026-12-27T00:20:25+00:00",
+   "is_new": true
   },
   {
    "id": "Vaypol:26668",
@@ -622,5 +685,5 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   }
  ],
- "all_count": 215
+ "all_count": 224
 }
