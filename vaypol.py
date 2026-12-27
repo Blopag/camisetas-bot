@@ -22,7 +22,8 @@ def fetch(site, cfg, norm, has_word):
                     continue
                 seen.add(it["id"])
                 blob = norm(f"{it['name']} {it.get('gender', '')}")
-                is_tr = "remera" in blob and has_word(blob, ["entrenamiento", "training", "precalentamiento", "pre match", "prematch", "tiro"])
+                is_tr = ("remera" in blob and has_word(blob, ["entrenamiento", "training", "precalentamiento", "pre match", "prematch", "tiro"])
+                         and has_word(blob, cfg["team_words"]))
                 if ("camiseta" not in blob and not is_tr) or has_word(blob, cfg["exclude_words"] + ["nino", "nina"]):
                     continue
                 if not has_word(blob, cfg["football_words"] + ["futbol"]):
