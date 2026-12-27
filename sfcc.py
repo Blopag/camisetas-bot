@@ -55,7 +55,8 @@ def fetch(site, cfg, norm, has_word):
             cat = re.search(r'"item_category":"([^"]*)"', tile)
             cat = cat.group(1) if cat else ""
             blob = norm(f"{name} {cat}")
-            if "camiseta" not in blob or has_word(blob, cfg["exclude_words"]) or has_word(blob, ["infantil", "nino", "nina"]):
+            is_tr = "remera" in blob and has_word(blob, ["entrenamiento", "training", "precalentamiento", "pre match", "prematch", "tiro"])
+            if ("camiseta" not in blob and not is_tr) or has_word(blob, cfg["exclude_words"]) or has_word(blob, ["infantil", "nino", "nina"]):
                 continue
             if not has_word(blob, cfg["football_words"] + ["futbol"]):
                 continue

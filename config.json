@@ -3,7 +3,7 @@
   "size_aliases": ["la", "large"],
   "min_discount_pct": 20,
   "min_installments": 1,
-  "search_terms": ["camiseta", "camiseta futbol", "camiseta seleccion", "camiseta titular", "camiseta alternativa", "camiseta entrenamiento"],
+  "search_terms": ["camiseta", "camiseta futbol", "camiseta seleccion", "camiseta titular", "camiseta alternativa", "camiseta entrenamiento", "camiseta precalentamiento", "remera entrenamiento futbol"],
   "max_pages_per_term": 8,
   "sites": [
     {"name": "Sporting", "base": "https://www.sporting.com.ar"},
@@ -25,6 +25,6 @@
     {"name": "Umbro Oficial", "base": "https://tienda.umbro.com.ar"},
     {"name": "Atomik Oficial", "base": "https://www.atomik.com.ar"}
   ],
-  "exclude_words": ["mujer", "women", "woman", "nino", "nina", "kids", "infantil", "infant", "junior", "bebe", "baby", "authentic", "jugador", "player", "match", "running", "musculosa", "basquet", "basket", "rugby", "padel", "tenis", "yoga", "gym", "fitness", "remera", "polera", "termica", "ciclismo", "voley", "hockey", "arquero", "goalkeeper"],
-  "football_words": ["futbol", "boca", "river", "racing", "independiente", "san lorenzo", "estudiantes", "velez", "newell", "rosario central", "talleres", "belgrano", "lanus", "banfield", "huracan", "argentinos", "gimnasia", "defensa", "tigre", "platense", "union", "colon", "godoy cruz", "instituto", "central cordoba", "sarmiento", "barracas", "riestra", "atletico tucuman", "afa", "seleccion", "argentina", "brasil", "españa", "espana", "francia", "alemania", "italia", "inglaterra", "portugal", "mexico", "uruguay", "colombia", "real madrid", "barcelona", "psg", "paris saint", "manchester", "liverpool", "chelsea", "arsenal", "juventus", "milan", "inter", "bayern", "atletico de madrid", "tottenham", "dortmund", "ajax", "flamengo", "palmeiras", "corinthians", "santos", "penarol", "nacional", "titular", "suplente", "alternativa", "entrenamiento", "pre match", "prematch", "training", "club", "home", "away", "fc", "cf"]
+  "exclude_words": ["mujer", "women", "woman", "nino", "nina", "kids", "infantil", "infant", "junior", "bebe", "baby", "authentic", "jugador", "player", "running", "musculosa", "basquet", "basket", "rugby", "padel", "tenis", "yoga", "gym", "fitness", "polera", "termica", "ciclismo", "voley", "hockey", "arquero", "goalkeeper"],
+  "football_words": ["futbol", "boca", "river", "racing", "independiente", "san lorenzo", "estudiantes", "velez", "newell", "rosario central", "talleres", "belgrano", "lanus", "banfield", "huracan", "argentinos", "gimnasia", "defensa", "tigre", "platense", "union", "colon", "godoy cruz", "instituto", "central cordoba", "sarmiento", "barracas", "riestra", "atletico tucuman", "afa", "seleccion", "argentina", "brasil", "españa", "espana", "francia", "alemania", "italia", "inglaterra", "portugal", "mexico", "uruguay", "colombia", "real madrid", "barcelona", "psg", "paris saint", "manchester", "liverpool", "chelsea", "arsenal", "juventus", "milan", "inter", "bayern", "atletico de madrid", "tottenham", "dortmund", "ajax", "flamengo", "palmeiras", "corinthians", "santos", "penarol", "nacional", "titular", "suplente", "alternativa", "entrenamiento", "precalentamiento", "pre match", "prematch", "training", "tiro", "club", "home", "away", "fc", "cf"]
 }

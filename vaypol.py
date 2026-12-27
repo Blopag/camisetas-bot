@@ -10,7 +10,7 @@ def fetch(site, cfg, norm, has_word):
     home = requests.get(BASE + "/", headers=HEADERS, timeout=30).text
     build = re.search(r'"buildId":"([^"]+)"', home).group(1)
     size, out, seen = cfg["size"].lower(), [], set()
-    for term in ["camiseta"]:
+    for term in ["camiseta", "entrenamiento"]:
         for page in range(1, 6):
             url = f"{BASE}/_next/data/{build}/futbolva/productos/o/ofertas/t/{size}/k/{term}/p/{page}.json"
             r = requests.get(url, headers=HEADERS, timeout=30)
@@ -22,7 +22,8 @@ def fetch(site, cfg, norm, has_word):
                     continue
                 seen.add(it["id"])
                 blob = norm(f"{it['name']} {it.get('gender', '')}")
-                if "camiseta" not in blob or has_word(blob, cfg["exclude_words"] + ["nino", "nina"]):
+                is_tr = "remera" in blob and has_word(blob, ["entrenamiento", "training", "precalentamiento", "pre match", "prematch", "tiro"])
+                if ("camiseta" not in blob and not is_tr) or has_word(blob, cfg["exclude_words"] + ["nino", "nina"]):
                     continue
                 if not has_word(blob, cfg["football_words"] + ["futbol"]):
                     continue

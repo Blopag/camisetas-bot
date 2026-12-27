@@ -58,7 +58,8 @@ def evaluate(p, site):
     name = p["productName"]
     blob = norm(" ".join([name, first(p, "Género"), first(p, "Disciplina"), first(p, "Versión De la Camiseta"),
                           first(p, "Tipo De Camiseta"), " ".join(p.get("categories", []))]))
-    if "camiseta" not in blob and "casaca" not in blob:
+    is_training_tee = "remera" in blob and has_word(blob, ["entrenamiento", "training", "precalentamiento", "pre match", "prematch", "tiro"])
+    if "camiseta" not in blob and "casaca" not in blob and not is_training_tee:
         return None
     if has_word(blob, CFG["exclude_words"]):
         return None

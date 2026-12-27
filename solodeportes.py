@@ -12,7 +12,7 @@ def _num(s):
 
 def fetch(site, cfg, norm, has_word):
     out, seen = [], set()
-    for term in ["camiseta futbol", "camiseta seleccion", "camiseta titular"]:
+    for term in ["camiseta futbol", "camiseta seleccion", "camiseta titular", "camiseta entrenamiento", "remera entrenamiento futbol"]:
         for page in range(1, cfg["max_pages_per_term"] + 1):
             try:
                 r = requests.get(f"{BASE}/catalogsearch/result/", params={"q": term, "p": page}, headers=HEADERS, timeout=30)
@@ -31,7 +31,8 @@ def fetch(site, cfg, norm, has_word):
                 seen.add(m.group(1))
                 url, name = m.group(1), html.unescape(re.sub(r"<[^>]+>", "", m.group(2))).strip()
                 blob = norm(name)
-                if "camiseta" not in blob or has_word(blob, cfg["exclude_words"] + ["nino", "nina"]):
+                is_tr = "remera" in blob and has_word(blob, ["entrenamiento", "training", "precalentamiento", "pre match", "prematch", "tiro"])
+                if ("camiseta" not in blob and not is_tr) or has_word(blob, cfg["exclude_words"] + ["nino", "nina"]):
                     continue
                 if not has_word(blob, cfg["football_words"] + ["futbol"]):
                     continue
