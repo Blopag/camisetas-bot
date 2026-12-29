@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:20:10+00:00",
+ "updated": "2026-12-29T18:29:38+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -128,7 +128,26 @@
    ],
    "sku": "400734",
    "image": "https://essential.vteximg.com.br/arquivos/ids/2309543/023-0501_1.jpg?v=639026277327270000",
-   "first_seen": "2026-12-19T02:54:42+00:00",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Sporting:68917",
+   "store": "Sporting",
+   "name": "Camiseta Puma Platense Train De Hombre",
+   "brand": "PUMA",
+   "url": "https://www.sporting.com.ar/camiseta-puma-platense-train-de-hombre-66133402-000/p",
+   "gender": "Hombre",
+   "price": 53999.0,
+   "list_price": 89999.0,
+   "discount": 40,
+   "installments": 12,
+   "installment_value": 4499.91,
+   "cards": [
+    "Mastercard"
+   ],
+   "sku": "310324697",
+   "image": "https://sporting.vteximg.com.br/arquivos/ids/3109850/66133402-000-1.jpg?v=639222324003300000",
+   "first_seen": "2026-12-29T18:29:38+00:00",
    "is_new": true
   },
   {
@@ -266,12 +285,11 @@
    "installments": 6,
    "installment_value": 16166.5,
    "cards": [
-    "American Express"
+    "Naranja"
    ],
    "sku": "418804",
    "image": "https://essential.vteximg.com.br/arquivos/ids/2579088/118-0027_1.jpg?v=639088230690900000",
-   "first_seen": "2026-12-28T21:20:10+00:00",
-   "is_new": true
+   "first_seen": "2026-12-28T21:20:10+00:00"
   },
   {
    "id": "Vaypol:31693",
@@ -329,8 +347,7 @@
    ],
    "sku": "436682",
    "image": "https://essential.vteximg.com.br/arquivos/ids/3201644/962-6015_1.jpg.jpg?v=639160178018570000",
-   "first_seen": "2026-12-19T02:54:42+00:00",
-   "is_new": true
+   "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
    "id": "Sportotal:26424",
@@ -547,8 +564,7 @@
    ],
    "sku": "4134",
    "image": "https://afaar.vteximg.com.br/arquivos/ids/159159/KF0322_1_APPAREL_Photography_Front-Center-View_white.jpg?v=639044367859530000",
-   "first_seen": "2026-12-28T21:20:10+00:00",
-   "is_new": true
+   "first_seen": "2026-12-28T21:20:10+00:00"
   },
   {
    "id": "Rossetti:20048",
@@ -569,8 +585,7 @@
    ],
    "sku": "102682",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/16588760/https---rossport.com.ar-images-email-JM-104448013.jpg.jpg?v=639192284134870000",
-   "first_seen": "2026-12-28T21:20:10+00:00",
-   "is_new": true
+   "first_seen": "2026-12-28T21:20:10+00:00"
   },
   {
    "id": "Vaypol:26668",
@@ -601,14 +616,13 @@
    "installments": 6,
    "installment_value": 24333.16,
    "cards": [
-    "American Express",
     "Mastercard",
+    "Naranja",
     "Visa"
    ],
    "sku": "442098",
    "image": "https://essential.vteximg.com.br/arquivos/ids/3300739/023-0638_1.jpg?v=639204098936400000",
-   "first_seen": "2026-12-28T21:20:10+00:00",
-   "is_new": true
+   "first_seen": "2026-12-28T21:20:10+00:00"
   },
   {
    "id": "Sporting:65571",
@@ -712,8 +726,7 @@
    ],
    "sku": "102674",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/16588744/https---rossport.com.ar-images-email-JM-104448203.jpg.jpg?v=639192283671330000",
-   "first_seen": "2026-12-28T21:20:10+00:00",
-   "is_new": true
+   "first_seen": "2026-12-28T21:20:10+00:00"
   },
   {
    "id": "Red Sport:371783",
@@ -750,15 +763,14 @@
    "installments": 6,
    "installment_value": 25999.83,
    "cards": [
-    "American Express",
     "Mastercard",
+    "Naranja",
     "Visa"
    ],
    "sku": "442535",
    "image": "https://essential.vteximg.com.br/arquivos/ids/3294733/023-0636_1.jpg.jpg?v=639198033485870000",
-   "first_seen": "2026-12-28T21:20:10+00:00",
-   "is_new": true
+   "first_seen": "2026-12-28T21:20:10+00:00"
   }
  ],
- "all_count": 226
+ "all_count": 225
 }
