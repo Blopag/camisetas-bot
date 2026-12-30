@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:29:38+00:00",
+ "updated": "2026-12-30T23:19:53+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -50,27 +50,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Rossetti:16186",
-   "store": "Rossetti",
-   "name": "CAMISETA FUTBOL HOMBRE PUMA KIDSUPER X MANCHESTER CITY",
-   "brand": "Puma",
-   "url": "https://www.rossettideportes.com/camiseta-futbol-hombre-puma-kidsuper-x-manchester-city--p-78106808-723/p",
-   "gender": "Hombre",
-   "price": 62500.0,
-   "list_price": 125000.0,
-   "discount": 50,
-   "installments": 12,
-   "installment_value": 5209.0,
-   "cards": [
-    "Mastercard",
-    "Naranja",
-    "Visa"
-   ],
-   "sku": "83207",
-   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/3837557/https---rossport.jpg?v=638883671527100000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Rossetti:16187",
    "store": "Rossetti",
    "name": "CAMISETA FUTBOL HOMBRE PUMA KIDSUPER X MANCHESTER CITY",
@@ -89,6 +68,27 @@
    ],
    "sku": "83211",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/3837674/https---rossport.jpg?v=638883676648400000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Rossetti:16186",
+   "store": "Rossetti",
+   "name": "CAMISETA FUTBOL HOMBRE PUMA KIDSUPER X MANCHESTER CITY",
+   "brand": "Puma",
+   "url": "https://www.rossettideportes.com/camiseta-futbol-hombre-puma-kidsuper-x-manchester-city--p-78106808-723/p",
+   "gender": "Hombre",
+   "price": 62500.0,
+   "list_price": 125000.0,
+   "discount": 50,
+   "installments": 12,
+   "installment_value": 5209.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
+   "sku": "83207",
+   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/3837557/https---rossport.jpg?v=638883671527100000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -111,26 +111,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Grid:50282",
-   "store": "Grid",
-   "name": "CAMISETA MITCHELL & NESS FRED TAYLOR  JACKSONVILLE JAGUARS 1998 HOMBRE",
-   "brand": "MITCHELL & NESS",
-   "url": "https://www.grid.com.ar/camiseta-mitchell---ness-fred-taylor--jacksonville-jaguars-1998-otros-hombre-0230501/p",
-   "gender": "Hombre",
-   "price": 153999.0,
-   "list_price": 279999.0,
-   "discount": 45,
-   "installments": 6,
-   "installment_value": 25666.5,
-   "cards": [
-    "Mastercard",
-    "Visa"
-   ],
-   "sku": "400734",
-   "image": "https://essential.vteximg.com.br/arquivos/ids/2309543/023-0501_1.jpg?v=639026277327270000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Sporting:68917",
    "store": "Sporting",
    "name": "Camiseta Puma Platense Train De Hombre",
@@ -143,12 +123,13 @@
    "installments": 12,
    "installment_value": 4499.91,
    "cards": [
-    "Mastercard"
+    "American Express",
+    "Mastercard",
+    "Visa"
    ],
    "sku": "310324697",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/3109850/66133402-000-1.jpg?v=639222324003300000",
-   "first_seen": "2026-12-29T18:29:38+00:00",
-   "is_new": true
+   "first_seen": "2026-12-29T18:29:38+00:00"
   },
   {
    "id": "Rossetti:21327",
@@ -205,7 +186,9 @@
    "installments": 12,
    "installment_value": 7499.91,
    "cards": [
-    "Mastercard"
+    "American Express",
+    "Mastercard",
+    "Visa"
    ],
    "sku": "310266237",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531429/71416101-000-1.jpg?v=639052105267130000",
@@ -224,7 +207,9 @@
    "installments": 12,
    "installment_value": 7499.91,
    "cards": [
-    "Mastercard"
+    "American Express",
+    "Mastercard",
+    "Visa"
    ],
    "sku": "310266229",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531389/71417101-000-1.jpg?v=639052096068130000",
@@ -273,25 +258,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Dash Deportes:51699",
-   "store": "Dash Deportes",
-   "name": "CAMISETA OFICIAL ATOMIK SAN LORENZO HOME HOMBRE",
-   "brand": "Atomik",
-   "url": "https://www.dashdeportes.com.ar/camiseta-oficial-atomik-san-lorenzo-home-futbol-hombre-1180027/p",
-   "gender": "Hombre",
-   "price": 96999.0,
-   "list_price": 148999.0,
-   "discount": 35,
-   "installments": 6,
-   "installment_value": 16166.5,
-   "cards": [
-    "Naranja"
-   ],
-   "sku": "418804",
-   "image": "https://essential.vteximg.com.br/arquivos/ids/2579088/118-0027_1.jpg?v=639088230690900000",
-   "first_seen": "2026-12-28T21:20:10+00:00"
-  },
-  {
    "id": "Vaypol:31693",
    "store": "Vaypol",
    "name": "Camiseta adidas Precalentamiento River Plate 25/26",
@@ -326,27 +292,6 @@
    ],
    "sku": "310248439",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2325774/image-41dcb4d7e1134382be0b7afd1c84364e.jpg?v=639322447799100000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Dash Deportes:53111",
-   "store": "Dash Deportes",
-   "name": "CAMISETA OFICIAL PUMA CLUB ATLETICO INDEPENDIENTE HOMBRE",
-   "brand": "Puma",
-   "url": "https://www.dashdeportes.com.ar/camiseta-oficial-puma-club-atletico-independiente-futbol-hombre-9626015/p",
-   "gender": "Hombre",
-   "price": 97999.0,
-   "list_price": 149999.0,
-   "discount": 35,
-   "installments": 3,
-   "installment_value": 32666.33,
-   "cards": [
-    "Mastercard",
-    "Naranja",
-    "Visa"
-   ],
-   "sku": "436682",
-   "image": "https://essential.vteximg.com.br/arquivos/ids/3201644/962-6015_1.jpg.jpg?v=639160178018570000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -387,10 +332,32 @@
    "installments": 6,
    "installment_value": 16666.5,
    "cards": [
-    "Fast payments with Mercado Pago"
+    "Fast payments with Mercado Pago",
+    "Naranja"
    ],
    "sku": "143494",
    "image": "https://sportotalar.vteximg.com.br/arquivos/ids/687599/JJ4331-1074-UNIPUR-BETSCA_1.jpg?v=639072155088900000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Dash Deportes:53111",
+   "store": "Dash Deportes",
+   "name": "CAMISETA OFICIAL PUMA CLUB ATLETICO INDEPENDIENTE HOMBRE",
+   "brand": "Puma",
+   "url": "https://www.dashdeportes.com.ar/camiseta-oficial-puma-club-atletico-independiente-futbol-hombre-9626015/p",
+   "gender": "Hombre",
+   "price": 99999.0,
+   "list_price": 149999.0,
+   "discount": 33,
+   "installments": 3,
+   "installment_value": 33333.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
+   "sku": "436682",
+   "image": "https://essential.vteximg.com.br/arquivos/ids/3201644/962-6015_1.jpg.jpg?v=639160178018570000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -545,6 +512,28 @@
    "first_seen": "2026-12-27T00:20:25+00:00"
   },
   {
+   "id": "Sporting:65569",
+   "store": "Sporting",
+   "name": "Camiseta adidas Titular Alemania 1994 De Hombre",
+   "brand": "ADIDAS",
+   "url": "https://www.sporting.com.ar/camiseta-adidas-titular-alemania-1994-de-hombre-6jn3705-000/p",
+   "gender": "Hombre",
+   "price": 125999.0,
+   "list_price": 179999.0,
+   "discount": 30,
+   "installments": 12,
+   "installment_value": 10499.91,
+   "cards": [
+    "American Express",
+    "Mastercard",
+    "Visa"
+   ],
+   "sku": "310293912",
+   "image": "https://sporting.vteximg.com.br/arquivos/ids/2790674/6JN3705-000-1.jpg?v=639161872549230000",
+   "first_seen": "2026-12-30T23:19:53+00:00",
+   "is_new": true
+  },
+  {
    "id": "AFA Shop:1205",
    "store": "AFA Shop",
    "name": "Camiseta Adidas Titular Colección \"Mundial 2006\" Selección Argentina",
@@ -565,6 +554,28 @@
    "sku": "4134",
    "image": "https://afaar.vteximg.com.br/arquivos/ids/159159/KF0322_1_APPAREL_Photography_Front-Center-View_white.jpg?v=639044367859530000",
    "first_seen": "2026-12-28T21:20:10+00:00"
+  },
+  {
+   "id": "Rossetti:21616",
+   "store": "Rossetti",
+   "name": "CAMISETA FUTBOL HOMBRE PUMA INDEPENDIENTE KING RETRO",
+   "brand": "Puma",
+   "url": "https://www.rossettideportes.com/camiseta-futbol-hombre-puma-independiente-king-retro-p-78694602-717/p",
+   "gender": "Hombre",
+   "price": 140000.0,
+   "list_price": 200000.0,
+   "discount": 30,
+   "installments": 12,
+   "installment_value": 11667.0,
+   "cards": [
+    "Mastercard",
+    "Naranja",
+    "Visa"
+   ],
+   "sku": "110336",
+   "image": "https://rossettiar.vteximg.com.br/arquivos/ids/16799387/https---rossport.com.ar-images-email-P-78694602.jpg.jpg?v=639287258567030000",
+   "first_seen": "2026-12-30T23:19:53+00:00",
+   "is_new": true
   },
   {
    "id": "Rossetti:20048",
@@ -604,27 +615,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Grid:54080",
-   "store": "Grid",
-   "name": "CAMISETA MITCHELL & NESS RAMS 1984 ERIC DICKERSON LOS ANGELES RAMS HOMBRE",
-   "brand": "MITCHELL & NESS",
-   "url": "https://www.grid.com.ar/remera-mitchell---ness-rams-1984-eric-dickerson-los-angeles-rams-futbol-hombre-0230638/p",
-   "gender": "Hombre",
-   "price": 145999.0,
-   "list_price": 194999.0,
-   "discount": 25,
-   "installments": 6,
-   "installment_value": 24333.16,
-   "cards": [
-    "Mastercard",
-    "Naranja",
-    "Visa"
-   ],
-   "sku": "442098",
-   "image": "https://essential.vteximg.com.br/arquivos/ids/3300739/023-0638_1.jpg?v=639204098936400000",
-   "first_seen": "2026-12-28T21:20:10+00:00"
-  },
-  {
    "id": "Sporting:65571",
    "store": "Sporting",
    "name": "Camiseta adidas Titular España 1994 De Hombre",
@@ -637,7 +627,9 @@
    "installments": 12,
    "installment_value": 11474.92,
    "cards": [
-    "Mastercard"
+    "American Express",
+    "Mastercard",
+    "Visa"
    ],
    "sku": "310293922",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2790733/6JN3707-000-1.jpg?v=639161878392870000",
@@ -683,31 +675,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Sportotal:22645",
-   "store": "Sportotal",
-   "name": "Camiseta Godoy Cruz Alternativa 1 Fiume Hombre 2025",
-   "brand": "FIUME",
-   "url": "https://www.sportotal.com.ar/camiseta-godoy-cruz-alternativa-1-fiume-hombre-2025-261gc6001-1078-blanco/p",
-   "gender": "HOMBRE",
-   "price": 69999.0,
-   "list_price": 89990.0,
-   "discount": 22,
-   "installments": 3,
-   "installment_value": 23333.0,
-   "cards": [
-    "American Express",
-    "Cabal",
-    "Fast payments with Mercado Pago",
-    "Mastercard",
-    "Naranja",
-    "Visa",
-    "WH Google Pay"
-   ],
-   "sku": "120069",
-   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/629878/261GC6001-1078-BLANCO_1.png?v=638743833929030000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Rossetti:20046",
    "store": "Rossetti",
    "name": "CAMISETA FUTBOL HOMBRE JOMA DANUBIO III 2",
@@ -749,28 +716,7 @@
    "sku": "1784746",
    "image": "https://redsport.vteximg.com.br/arquivos/ids/1226052/GA025539110.jpg?v=639175522064370000",
    "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Grid:54144",
-   "store": "Grid",
-   "name": "CAMISETA MITCHELL & NESS OAKLAND RAIDERS - KEN STABLER HOMBRE",
-   "brand": "MITCHELL & NESS",
-   "url": "https://www.grid.com.ar/remera-mitchell---ness-oakland-raiders---ken-stabler-futbol-hombre-0230636/p",
-   "gender": "Hombre",
-   "price": 155999.0,
-   "list_price": 194999.0,
-   "discount": 20,
-   "installments": 6,
-   "installment_value": 25999.83,
-   "cards": [
-    "Mastercard",
-    "Naranja",
-    "Visa"
-   ],
-   "sku": "442535",
-   "image": "https://essential.vteximg.com.br/arquivos/ids/3294733/023-0636_1.jpg.jpg?v=639198033485870000",
-   "first_seen": "2026-12-28T21:20:10+00:00"
   }
  ],
- "all_count": 225
+ "all_count": 219
 }
