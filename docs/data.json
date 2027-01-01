@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:23:38+00:00",
+ "updated": "2027-01-01T18:43:13+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -109,8 +109,7 @@
    ],
    "sku": "400734",
    "image": "https://essential.vteximg.com.br/arquivos/ids/2309543/023-0501_1.jpg?v=639026277327270000",
-   "first_seen": "2026-12-19T02:54:42+00:00",
-   "is_new": true
+   "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
    "id": "Sportotal:23222",
@@ -130,25 +129,6 @@
    "sku": "123004",
    "image": "https://sportotalar.vteximg.com.br/arquivos/ids/633821/JI6817-1074-EASY-PINK_1.png?v=638774912938970000",
    "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Sporting:68917",
-   "store": "Sporting",
-   "name": "Camiseta Puma Platense Train De Hombre",
-   "brand": "PUMA",
-   "url": "https://www.sporting.com.ar/camiseta-puma-platense-train-de-hombre-66133402-000/p",
-   "gender": "Hombre",
-   "price": 53999.0,
-   "list_price": 89999.0,
-   "discount": 40,
-   "installments": 12,
-   "installment_value": 4499.91,
-   "cards": [
-    "Mastercard"
-   ],
-   "sku": "310324697",
-   "image": "https://sporting.vteximg.com.br/arquivos/ids/3109850/66133402-000-1.jpg?v=639222324003300000",
-   "first_seen": "2026-12-29T18:29:38+00:00"
   },
   {
    "id": "Rossetti:21327",
@@ -205,7 +185,8 @@
    "installments": 12,
    "installment_value": 7499.91,
    "cards": [
-    "Mastercard"
+    "Mastercard",
+    "Mastercard - Cencopay"
    ],
    "sku": "310266237",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531429/71416101-000-1.jpg?v=639052105267130000",
@@ -224,7 +205,8 @@
    "installments": 12,
    "installment_value": 7499.91,
    "cards": [
-    "Mastercard"
+    "Mastercard",
+    "Mastercard - Cencopay"
    ],
    "sku": "310266229",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531389/71417101-000-1.jpg?v=639052096068130000",
@@ -282,8 +264,8 @@
    "price": 97499,
    "list_price": 149999,
    "discount": 35,
-   "installments": 6,
-   "installment_value": 16249,
+   "installments": 3,
+   "installment_value": 32499,
    "sku": "10-KA4055",
    "image": "https://production.cdn.vaypol.com/variants/lpbaj0xzdl40c71bahtwa7pq0sya/b96acdf7b3e1356dea9bd5656af8e64bbc8ce1f5cfda2a0d1e2d872323b20cc0",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -347,7 +329,8 @@
    "installments": 6,
    "installment_value": 16666.5,
    "cards": [
-    "Fast payments with Mercado Pago"
+    "Fast payments with Mercado Pago",
+    "Naranja"
    ],
    "sku": "143494",
    "image": "https://sportotalar.vteximg.com.br/arquivos/ids/687599/JJ4331-1074-UNIPUR-BETSCA_1.jpg?v=639072155088900000",
@@ -517,7 +500,8 @@
    "installments": 12,
    "installment_value": 10499.91,
    "cards": [
-    "Mastercard"
+    "Mastercard",
+    "Mastercard - Cencopay"
    ],
    "sku": "310293912",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2790674/6JN3705-000-1.jpg?v=639161872549230000",
@@ -597,30 +581,11 @@
    "price": 89999,
    "list_price": 119999,
    "discount": 25,
-   "installments": 6,
-   "installment_value": 14999,
+   "installments": 3,
+   "installment_value": 29999,
    "sku": "11-2/779971/02",
    "image": "https://production.cdn.vaypol.com/variants/hcoo7zbx91hfn4bbcf6vfm2ri0lx/b96acdf7b3e1356dea9bd5656af8e64bbc8ce1f5cfda2a0d1e2d872323b20cc0",
    "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
-   "id": "Sporting:65571",
-   "store": "Sporting",
-   "name": "Camiseta adidas Titular España 1994 De Hombre",
-   "brand": "ADIDAS",
-   "url": "https://www.sporting.com.ar/camiseta-adidas-titular-espana-1994-de-hombre-6jn3707-000/p",
-   "gender": "Hombre",
-   "price": 137699.15,
-   "list_price": 179999.0,
-   "discount": 24,
-   "installments": 12,
-   "installment_value": 11474.92,
-   "cards": [
-    "Mastercard"
-   ],
-   "sku": "310293922",
-   "image": "https://sporting.vteximg.com.br/arquivos/ids/2790733/6JN3707-000-1.jpg?v=639161878392870000",
-   "first_seen": "2026-12-21T20:03:00+00:00"
   },
   {
    "id": "Vaypol:33872",
@@ -632,8 +597,8 @@
    "price": 69299,
    "list_price": 89999,
    "discount": 23,
-   "installments": 6,
-   "installment_value": 11549,
+   "installments": 3,
+   "installment_value": 23099,
    "sku": "135-GYEA12MA0126",
    "image": "https://production.cdn.vaypol.com/variants/k7jdyfcl9s3nt9yfwjnb7w6j7die/b96acdf7b3e1356dea9bd5656af8e64bbc8ce1f5cfda2a0d1e2d872323b20cc0",
    "first_seen": "2026-12-19T02:54:42+00:00"
@@ -705,5 +670,5 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   }
  ],
- "all_count": 226
+ "all_count": 224
 }
