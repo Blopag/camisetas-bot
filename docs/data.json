@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:43:13+00:00",
+ "updated": "2027-01-02T17:16:03+00:00",
  "size": "L",
  "min_discount": 20,
  "items": [
@@ -112,25 +112,6 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
-   "id": "Sportotal:23222",
-   "store": "Sportotal",
-   "name": "Camiseta Adidas Hombre Local Inter Miami Cf 25-26 Messi",
-   "brand": "Adidas",
-   "url": "https://www.sportotal.com.ar/camiseta-adidas-hombre-local-inter-miami-cf-25-26-messi-ji6817-1074-easy-pink/p",
-   "gender": "HOMBRE",
-   "price": 69999.0,
-   "list_price": 129999.0,
-   "discount": 46,
-   "installments": 9,
-   "installment_value": 7777.66,
-   "cards": [
-    "Fast payments with Mercado Pago"
-   ],
-   "sku": "123004",
-   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/633821/JI6817-1074-EASY-PINK_1.png?v=638774912938970000",
-   "first_seen": "2026-12-19T02:54:42+00:00"
-  },
-  {
    "id": "Rossetti:21327",
    "store": "Rossetti",
    "name": "CAMISETA FUTBOL HOMBRE PUMA AC AWAY MILAN REPLICA 25-26",
@@ -185,8 +166,10 @@
    "installments": 12,
    "installment_value": 7499.91,
    "cards": [
+    "American Express",
     "Mastercard",
-    "Mastercard - Cencopay"
+    "Mastercard - Cencopay",
+    "Visa"
    ],
    "sku": "310266237",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531429/71416101-000-1.jpg?v=639052105267130000",
@@ -205,8 +188,10 @@
    "installments": 12,
    "installment_value": 7499.91,
    "cards": [
+    "American Express",
     "Mastercard",
-    "Mastercard - Cencopay"
+    "Mastercard - Cencopay",
+    "Visa"
    ],
    "sku": "310266229",
    "image": "https://sporting.vteximg.com.br/arquivos/ids/2531389/71417101-000-1.jpg?v=639052096068130000",
@@ -334,6 +319,31 @@
    ],
    "sku": "143494",
    "image": "https://sportotalar.vteximg.com.br/arquivos/ids/687599/JJ4331-1074-UNIPUR-BETSCA_1.jpg?v=639072155088900000",
+   "first_seen": "2026-12-19T02:54:42+00:00"
+  },
+  {
+   "id": "Sportotal:23222",
+   "store": "Sportotal",
+   "name": "Camiseta Adidas Hombre Local Inter Miami Cf 25-26 Messi",
+   "brand": "Adidas",
+   "url": "https://www.sportotal.com.ar/camiseta-adidas-hombre-local-inter-miami-cf-25-26-messi-ji6817-1074-easy-pink/p",
+   "gender": "HOMBRE",
+   "price": 89999.0,
+   "list_price": 129999.0,
+   "discount": 31,
+   "installments": 3,
+   "installment_value": 29999.66,
+   "cards": [
+    "American Express",
+    "Cabal",
+    "Fast payments with Mercado Pago",
+    "Mastercard",
+    "Naranja",
+    "Visa",
+    "WH Google Pay"
+   ],
+   "sku": "123004",
+   "image": "https://sportotalar.vteximg.com.br/arquivos/ids/633821/JI6817-1074-EASY-PINK_1.png?v=638774912938970000",
    "first_seen": "2026-12-19T02:54:42+00:00"
   },
   {
@@ -486,26 +496,6 @@
    "sku": "99107",
    "image": "https://rossettiar.vteximg.com.br/arquivos/ids/16248889/https---rossport.com.ar-images-email-A-JN2074.jpg.jpg?v=639124809322000000",
    "first_seen": "2026-12-27T00:20:25+00:00"
-  },
-  {
-   "id": "Sporting:65569",
-   "store": "Sporting",
-   "name": "Camiseta adidas Titular Alemania 1994 De Hombre",
-   "brand": "ADIDAS",
-   "url": "https://www.sporting.com.ar/camiseta-adidas-titular-alemania-1994-de-hombre-6jn3705-000/p",
-   "gender": "Hombre",
-   "price": 125999.0,
-   "list_price": 179999.0,
-   "discount": 30,
-   "installments": 12,
-   "installment_value": 10499.91,
-   "cards": [
-    "Mastercard",
-    "Mastercard - Cencopay"
-   ],
-   "sku": "310293912",
-   "image": "https://sporting.vteximg.com.br/arquivos/ids/2790674/6JN3705-000-1.jpg?v=639161872549230000",
-   "first_seen": "2026-12-30T23:19:53+00:00"
   },
   {
    "id": "AFA Shop:1205",
@@ -670,5 +660,5 @@
    "first_seen": "2026-12-19T02:54:42+00:00"
   }
  ],
- "all_count": 224
+ "all_count": 225
 }
